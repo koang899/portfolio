@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuoteFlow — ระบบทำใบเสนอราคา (Demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0F1115; --bg-alt:#171A20; --card:#1C2028; --line:#262B33;
+    --ink:#EDEFF3; --ink-dim:#8B93A1;
+    --teal:#29D9C2; --teal-dim:rgba(41,217,194,.12);
+    --amber:#FF8A3D; --amber-dim:rgba(255,138,61,.14);
+    --err:#FF5C6C;
+    --radius:6px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Thai',sans-serif;
+    background-image:radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0);
+    background-size:32px 32px;min-height:100vh;
+  }
+  .mono{font-family:'JetBrains Mono',monospace;}
+  h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;}
+
+  header{border-bottom:1px solid var(--line);padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;background:rgba(15,17,21,.94);backdrop-filter:blur(6px);z-index:20;}
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand h1{font-size:18px;font-weight:700;}
+  .demo-badge{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;padding:4px 9px;border:1px solid var(--amber);color:var(--amber);border-radius:20px;}
+
+  .steps{display:flex;gap:6px;font-family:'JetBrains Mono',monospace;font-size:11px;}
+  .step-dot{padding:7px 13px;border-radius:20px;background:var(--card);color:var(--ink-dim);border:1px solid var(--line);}
+  .step-dot.active{background:var(--teal);color:#0F1115;border-color:var(--teal);font-weight:600;}
+  .step-dot.done{border-color:var(--teal);color:var(--teal);}
+
+  .wrap{max-width:820px;margin:0 auto;padding:36px 24px 70px;}
+  .view{display:none;}
+  .view.active{display:block;animation:fadein .25s ease;}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+
+  .panel{background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-bottom:20px;}
+  .panel h2{font-size:19px;margin-bottom:6px;}
+  .panel .desc{color:var(--ink-dim);font-size:13.5px;margin-bottom:24px;}
+
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--ink-dim);text-transform:uppercase;margin-bottom:7px;}
+  .field input,.field select,.field textarea{
+    width:100%;background:var(--card);border:1px solid var(--line);color:var(--ink);
+    font-family:'IBM Plex Sans Thai',sans-serif;font-size:14px;padding:11px 12px;border-radius:var(--radius);
+  }
+  .field textarea{min-height:90px;resize:vertical;}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--teal);outline-offset:1px;}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+
+  .item-check{
+    display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);
+    border-radius:var(--radius);margin-bottom:8px;background:var(--card);
+  }
+  .item-check input[type=checkbox]{width:16px;height:16px;accent-color:var(--teal);}
+  .item-check label{flex:1;font-size:13.5px;cursor:pointer;}
+  .item-check .price{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--ink-dim);}
+  .item-check .qty{width:60px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:5px 6px;font-family:'JetBrains Mono',monospace;text-align:center;}
+
+  .btn{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;padding:12px 22px;border-radius:var(--radius);border:1px solid var(--teal);background:var(--teal);color:#0F1115;cursor:pointer;transition:.15s;}
+  .btn:hover{background:transparent;color:var(--teal);}
+  .btn:disabled{opacity:.4;cursor:not-allowed;}
+  .btn.ghost{background:transparent;color:var(--ink-dim);border-color:var(--line);}
+  .btn.ghost:hover{border-color:var(--teal);color:var(--teal);}
+  .btn.warn{border-color:var(--amber);background:var(--amber);}
+  .btn.warn:hover{background:transparent;color:var(--amber);}
+
+  .loading-box{text-align:center;padding:60px 20px;}
+  .spinner{width:40px;height:40px;border:3px solid var(--line);border-top-color:var(--teal);border-radius:50%;margin:0 auto 20px;animation:spin 0.8s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .loading-box .ltext{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-dim);}
+
+  /* quotation document */
+  .quote-doc{background:#fff;color:#1a1a1a;border-radius:var(--radius);padding:40px;font-family:'IBM Plex Sans Thai',sans-serif;}
+  .qd-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #1a1a1a;padding-bottom:18px;margin-bottom:22px;}
+  .qd-head h2{font-size:22px;color:#1a1a1a;}
+  .qd-head .qd-sub{font-size:12px;color:#666;font-family:'JetBrains Mono',monospace;margin-top:4px;}
+  .qd-meta{text-align:right;font-size:12.5px;color:#444;font-family:'JetBrains Mono',monospace;line-height:1.8;}
+  .qd-parties{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:26px;font-size:13px;}
+  .qd-parties .plabel{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.08em;color:#888;text-transform:uppercase;margin-bottom:6px;}
+  .qd-table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:20px;}
+  .qd-table th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#666;border-bottom:1px solid #ddd;padding:8px 6px;}
+  .qd-table td{padding:10px 6px;border-bottom:1px solid #eee;}
+  .qd-table td.num,.qd-table th.num{text-align:right;font-family:'JetBrains Mono',monospace;}
+  .qd-totals{margin-left:auto;width:280px;font-size:13.5px;}
+  .qd-totals .row{display:flex;justify-content:space-between;padding:6px 0;}
+  .qd-totals .row.grand{border-top:2px solid #1a1a1a;font-weight:700;font-size:16px;padding-top:10px;margin-top:6px;}
+  .qd-note{margin-top:26px;font-size:12px;color:#666;border-top:1px solid #eee;padding-top:16px;}
+
+  .status-banner{padding:14px 18px;border-radius:var(--radius);font-size:13.5px;margin-bottom:20px;font-family:'JetBrains Mono',monospace;}
+  .status-banner.pending{background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber);}
+  .status-banner.approved{background:var(--teal-dim);color:var(--teal);border:1px solid var(--teal);}
+
+  .action-row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;}
+
+  @media print{
+    header,.steps,.action-row,.status-banner,body > *:not(#view-review){display:none !important;}
+    .panel{border:none;background:transparent;padding:0;}
+    body{background:#fff;}
+  }
+  @media(max-width:640px){
+    .field-row{grid-template-columns:1fr;}
+    .qd-parties{grid-template-columns:1fr;}
+    .qd-head{flex-direction:column;gap:10px;}
+    .qd-meta{text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>🧾 QuoteFlow</h1>
+    <span class="demo-badge">DEMO</span>
+  </div>
+  <div class="steps">
+    <div class="step-dot active" id="dot1">1. ความต้องการลูกค้า</div>
+    <div class="step-dot" id="dot2">2. ประมวลผล</div>
+    <div class="step-dot" id="dot3">3. ตรวจสอบ &amp; อนุมัติ</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- STEP 1: INTAKE -->
+  <div class="view active" id="view-intake">
+    <div class="panel">
+      <h2>ข้อมูลลูกค้าและความต้องการ</h2>
+      <div class="desc">กรอกข้อมูลลูกค้าและเลือกบริการที่ลูกค้าต้องการ ระบบจะช่วยประเมินราคาให้อัตโนมัติจากรายการที่เลือก</div>
+
+      <div class="field-row">
+        <div class="field"><label>ชื่อลูกค้า / บริษัท</label><input type="text" id="custName" placeholder="เช่น ร้านกาแฟดอยคำ"></div>
+        <div class="field"><label>เบอร์ติดต่อ</label><input type="tel" id="custPhone" placeholder="08x-xxx-xxxx"></div>
+      </div>
+
+      <div class="field">
+        <label>ประเภทงาน</label>
+        <select id="projCategory">
+          <option value="web">พัฒนาเว็บไซต์ / เว็บแอป</option>
+          <option value="network">ติดตั้งเครือข่าย / CCTV</option>
+          <option value="itsupport">IT Support</option>
+          <option value="queue">ระบบจองคิว</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>รายการบริการที่ลูกค้าต้องการ</label>
+        <div id="itemList"></div>
+      </div>
+
+      <div class="field">
+        <label>รายละเอียดเพิ่มเติมจากลูกค้า (ใส่เป็นหมายเหตุในใบเสนอราคา)</label>
+        <textarea id="custNotes" placeholder="เช่น ต้องการให้เสร็จภายในสิ้นเดือน, ต้องการโดเมนของตัวเอง ฯลฯ"></textarea>
+      </div>
+
+      <button class="btn" id="analyzeBtn">วิเคราะห์และสร้างใบเสนอราคา →</button>
+    </div>
+  </div>
+
+  <!-- STEP 2: PROCESSING -->
+  <div class="view" id="view-processing">
+    <div class="panel loading-box">
+      <div class="spinner"></div>
+      <div class="ltext">กำลังประมวลผลรายการและคำนวณราคา...</div>
+    </div>
+  </div>
+
+  <!-- STEP 3: REVIEW -->
+  <div class="view" id="view-review">
+    <div class="status-banner pending" id="statusBanner">
+      ⏳ รอการตรวจสอบ — ใบเสนอราคานี้ยังไม่ถูกส่งให้ลูกค้า จนกว่าคุณจะกด "อนุมัติ"
+    </div>
+
+    <div class="quote-doc" id="quoteDoc"></div>
+
+    <div class="action-row">
+      <button class="btn ghost" id="backEditBtn">← กลับไปแก้ไขรายการ</button>
+      <button class="btn warn" id="approveBtn">✅ อนุมัติ — พร้อมส่งให้ลูกค้า</button>
+      <button class="btn ghost" id="printBtn" style="display:none;">🖨 พิมพ์ / บันทึกเป็น PDF</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const catalog = {
+    web: {
+      label:"พัฒนาเว็บไซต์ / เว็บแอป",
+      items:[
+        {name:"Landing Page 1 หน้า", price:5000},
+        {name:"เว็บไซต์ Portfolio", price:7000},
+        {name:"เว็บไซต์บริษัท (5 หน้า)", price:15000},
+        {name:"เว็บแอปพร้อมฐานข้อมูล", price:25000},
+        {name:"ดูแลเว็บไซต์รายเดือน", price:1500},
+      ]
+    },
+    network: {
+      label:"ติดตั้งเครือข่าย / CCTV",
+      items:[
+        {name:"ติดตั้งกล้องวงจรปิด (ต่อจุด)", price:2500},
+        {name:"เดินสายแลน (ต่อจุด)", price:500},
+        {name:"ตั้งค่า Router / Switch", price:1500},
+        {name:"ระบบ Access Control", price:8000},
+      ]
+    },
+    itsupport: {
+      label:"IT Support",
+      items:[
+        {name:"ตรวจเช็คระบบ (ต่อครั้ง)", price:800},
+        {name:"แก้ปัญหาเครื่องคอมพิวเตอร์ (ต่อเครื่อง)", price:500},
+        {name:"ติดตั้งซอฟต์แวร์ (ต่อเครื่อง)", price:300},
+      ]
+    },
+    queue: {
+      label:"ระบบจองคิว",
+      items:[
+        {name:"ระบบจองคิวพื้นฐาน", price:12000},
+        {name:"เพิ่มระบบแจ้งเตือนอัตโนมัติ", price:3000},
+        {name:"เชื่อมต่อฐานข้อมูล", price:5000},
+      ]
+    }
+  };
+
+  let quoteNumber = 'QT-' + new Date().getFullYear().toString().slice(-2) + Math.floor(1000+Math.random()*9000);
+
+  function renderItemList(){
+    const cat = document.getElementById('projCategory').value;
+    const items = catalog[cat].items;
+    document.getElementById('itemList').innerHTML = items.map((it, i) => `
+      <div class="item-check">
+        <input type="checkbox" id="chk_${cat}_${i}" data-cat="${cat}" data-idx="${i}">
+        <label for="chk_${cat}_${i}">${it.name}</label>
+        <input type="number" class="qty" id="qty_${cat}_${i}" value="1" min="1">
+        <div class="price mono">฿${it.price.toLocaleString()}</div>
+      </div>
+    `).join('');
+  }
+
+  document.getElementById('projCategory').addEventListener('change', renderItemList);
+  renderItemList();
+
+  function goStep(n){
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    document.querySelectorAll('.step-dot').forEach(d => d.classList.remove('active'));
+    if(n===1){ document.getElementById('view-intake').classList.add('active'); document.getElementById('dot1').classList.add('active'); }
+    if(n===2){ document.getElementById('view-processing').classList.add('active'); document.getElementById('dot2').classList.add('active'); document.getElementById('dot1').classList.add('done'); }
+    if(n===3){ document.getElementById('view-review').classList.add('active'); document.getElementById('dot3').classList.add('active'); document.getElementById('dot1').classList.add('done'); document.getElementById('dot2').classList.add('done'); }
+  }
+
+  document.getElementById('analyzeBtn').addEventListener('click', () => {
+    const cat = document.getElementById('projCategory').value;
+    const checked = catalog[cat].items.filter((it,i) => document.getElementById(`chk_${cat}_${i}`)?.checked);
+    if(checked.length === 0){ alert('กรุณาเลือกรายการบริการอย่างน้อย 1 รายการ'); return; }
+    goStep(2);
+    setTimeout(() => { buildQuote(); goStep(3); }, 1400);
+  });
+
+  document.getElementById('backEditBtn').addEventListener('click', () => goStep(1));
+
+  function buildQuote(){
+    const cat = document.getElementById('projCategory').value;
+    const items = catalog[cat].items;
+    const lines = [];
+    items.forEach((it,i) => {
+      const chk = document.getElementById(`chk_${cat}_${i}`);
+      if(chk && chk.checked){
+        const qty = parseInt(document.getElementById(`qty_${cat}_${i}`).value) || 1;
+        lines.push({name: it.name, qty, price: it.price, total: it.price * qty});
+      }
+    });
+    const subtotal = lines.reduce((a,l) => a+l.total, 0);
+    const vat = subtotal * 0.07;
+    const grand = subtotal + vat;
+
+    const custName = document.getElementById('custName').value.trim() || 'ลูกค้า';
+    const custPhone = document.getElementById('custPhone').value.trim() || '-';
+    const notes = document.getElementById('custNotes').value.trim();
+    const today = new Date();
+    const validUntil = new Date(today.getTime() + 15*24*60*60*1000);
+    const fmtDate = d => d.toLocaleDateString('th-TH', {year:'numeric',month:'long',day:'numeric'});
+
+    document.getElementById('quoteDoc').innerHTML = `
+      <div class="qd-head">
+        <div>
+          <h2>ใบเสนอราคา / QUOTATION</h2>
+          <div class="qd-sub">${catalog[cat].label}</div>
+        </div>
+        <div class="qd-meta">
+          เลขที่: ${quoteNumber}<br>
+          วันที่: ${fmtDate(today)}<br>
+          ยืนราคาถึง: ${fmtDate(validUntil)}
+        </div>
+      </div>
+      <div class="qd-parties">
+        <div>
+          <div class="plabel">ผู้เสนอราคา</div>
+          Sumet Phuphakdee<br>
+          sumetphuphakdee@gmail.com<br>
+          092-770-0263
+        </div>
+        <div>
+          <div class="plabel">เสนอราคาให้</div>
+          ${custName}<br>
+          ${custPhone}
+        </div>
+      </div>
+      <table class="qd-table">
+        <thead><tr><th>รายการ</th><th class="num">จำนวน</th><th class="num">ราคา/หน่วย</th><th class="num">รวม</th></tr></thead>
+        <tbody>
+          ${lines.map(l => `<tr><td>${l.name}</td><td class="num">${l.qty}</td><td class="num">฿${l.price.toLocaleString()}</td><td class="num">฿${l.total.toLocaleString()}</td></tr>`).join('')}
+        </tbody>
+      </table>
+      <div class="qd-totals">
+        <div class="row"><span>รวมเป็นเงิน</span><span>฿${subtotal.toLocaleString()}</span></div>
+        <div class="row"><span>VAT 7%</span><span>฿${vat.toLocaleString(undefined,{maximumFractionDigits:2})}</span></div>
+        <div class="row grand"><span>ยอดรวมทั้งสิ้น</span><span>฿${grand.toLocaleString(undefined,{maximumFractionDigits:2})}</span></div>
+      </div>
+      ${notes ? `<div class="qd-note"><b>หมายเหตุจากลูกค้า:</b> ${notes}</div>` : ''}
+      <div class="qd-note">ใบเสนอราคานี้เป็นเอกสารประเมินราคาเบื้องต้น อาจเปลี่ยนแปลงตามรายละเอียดงานจริง</div>
+    `;
+  }
+
+  document.getElementById('approveBtn').addEventListener('click', () => {
+    const banner = document.getElementById('statusBanner');
+    banner.className = 'status-banner approved';
+    banner.textContent = '✅ อนุมัติแล้ว — พร้อมส่งใบเสนอราคานี้ให้ลูกค้า';
+    document.getElementById('approveBtn').disabled = true;
+    document.getElementById('printBtn').style.display = 'inline-block';
+  });
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+</script>
+
+</body>
+</html>

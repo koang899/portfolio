@@ -2,573 +2,358 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sumet Phuphakdee — Field Service Engineer &amp; AI-Assisted Developer</title>
-<meta name="description" content="สุเมธ ภูภักดี — Field Service Engineer สาย Electrical & Automation / IT-Network Infrastructure และ Programmer ที่ใช้ AI ช่วยพัฒนาเว็บไซต์">
-<meta name="keywords" content="Sumet Phuphakdee, สุเมธ ภูภักดี, Field Service Engineer, Machine Installation, IT Support, Network Engineer, Web Developer, AI-Assisted Development, Portfolio">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Sumet Phuphakdee — Field Service &amp; Systems Engineer</title>
+<meta name="description" content="สุเมธ ภูภักดี — วิศวกรคอมพิวเตอร์ สาย Field Service / Machine Installation, IT-Network Infrastructure และนักพัฒนาระบบเว็บ-แอปแบบ Full-stack ที่ใช้ AI เร่งการส่งมอบงาน">
+<meta name="keywords" content="Sumet Phuphakdee, สุเมธ ภูภักดี, Field Service Engineer, Machine Installation, Commissioning, Network Engineer, Full-stack Developer, Next.js, AI-Assisted Development, Portfolio">
 <meta name="author" content="Sumet Phuphakdee">
 <link rel="canonical" href="https://portfolio-phi-henna-udks9n6u3g.vercel.app/">
-
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio-phi-henna-udks9n6u3g.vercel.app/">
-<meta property="og:title" content="Sumet Phuphakdee — Field Service Engineer & AI-Assisted Developer">
-<meta property="og:description" content="Field Service Engineer สาย Electrical & Automation / IT-Network Infrastructure และ Programmer ที่ใช้ AI ช่วยพัฒนาเว็บไซต์">
+<meta property="og:title" content="Sumet Phuphakdee — Field Service & Systems Engineer">
+<meta property="og:description" content="จากเครื่องจักร สู่เครือข่าย สู่ซอฟต์แวร์ — ติดตั้ง ดูแล และสร้างระบบที่ทำงานได้จริง">
 <meta property="og:image" content="https://portfolio-phi-henna-udks9n6u3g.vercel.app/assets/og-image.png">
 <meta property="og:locale" content="th_TH">
-
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sumet Phuphakdee — Field Service Engineer & AI-Assisted Developer">
-<meta name="twitter:description" content="Field Service Engineer สาย Electrical & Automation / IT-Network Infrastructure และ Programmer">
 <meta name="twitter:image" content="https://portfolio-phi-henna-udks9n6u3g.vercel.app/assets/og-image.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Sora:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#080B12;
-    --bg-alt:#111826;
-    --bg-alt-2:#0D1420;
-    --line:#1E2A3D;
-    --ink:#EDF1F7;
-    --ink-dim:#8B96AA;
-    --accent:#3C8CFF;
-    --accent-2:#6FC6FF;
-    --accent-dim:rgba(60,140,255,.14);
-    --radius:20px;
-    --radius-sm:12px;
-    --font-scale:1;
-    --shadow:0 1px 2px rgba(0,0,0,.2), 0 16px 40px rgba(0,0,0,.4);
-    --glow:0 0 80px rgba(60,140,255,.3);
-    --grad:linear-gradient(120deg,var(--accent),var(--accent-2));
+    --bg:#070A10; --bg-2:#0C111B; --card:#101725; --card-2:#0B111C; --line:#1C2638; --line-2:#26334A;
+    --ink:#ECF0F6; --ink-2:#A5B0C2; --ink-3:#6E7A8F;
+    --accent:#3C8CFF; --accent-2:#6FC6FF; --amber:#FFB547; --green:#3DDC97;
+    --accent-dim:rgba(60,140,255,.12);
+    --grad:linear-gradient(120deg,#3C8CFF,#6FC6FF);
+    --shadow:0 1px 2px rgba(0,0,0,.25),0 18px 44px rgba(0,0,0,.38);
+    --r:18px; --r-sm:11px; --fs:1;
+    --head:'Sora','IBM Plex Sans Thai',sans-serif; --body:'IBM Plex Sans Thai',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+    color-scheme:dark;
   }
   :root[data-theme="light"]{
-    --bg:#EEF1F6;
-    --bg-alt:#FFFFFF;
-    --bg-alt-2:#F5F7FB;
-    --line:#E4E8F0;
-    --ink:#12151C;
-    --ink-dim:#5B6472;
-    --accent:#2B6CFF;
-    --accent-2:#2B6CFF;
-    --accent-dim:rgba(43,108,255,.10);
-    --shadow:0 1px 2px rgba(16,24,40,.05), 0 8px 24px rgba(16,24,40,.08);
-    --glow:0 0 80px rgba(43,108,255,.15);
+    --bg:#F3F5F9; --bg-2:#EAEEF5; --card:#FFFFFF; --card-2:#F6F8FC; --line:#E1E6EF; --line-2:#CED6E3;
+    --ink:#0F1520; --ink-2:#4A5568; --ink-3:#7A8597;
+    --accent:#2563EB; --accent-2:#1D4FD7; --amber:#B86E00; --green:#0E9F6E;
+    --accent-dim:rgba(37,99,235,.08);
+    --shadow:0 1px 2px rgba(16,24,40,.05),0 10px 28px rgba(16,24,40,.08);
+    color-scheme:light;
   }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;background:var(--bg);color:var(--ink);
-    font-family:'IBM Plex Sans Thai',sans-serif;line-height:1.7;
-    font-size:calc(16px * var(--font-scale));
-    transition:background-color .2s,color .2s;
-    overflow-x:hidden;
-  }
-  ::selection{background:var(--accent);color:#fff;}
-  a{color:var(--accent-2);text-decoration:none;}
-  a:hover{text-decoration:underline;}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
-  .mono{font-family:'JetBrains Mono',monospace;}
-  .wrap{max-width:1240px;margin:0 auto;padding:0 28px;}
-  section{padding:88px 0;}
-  h1,h2,h3{font-family:'IBM Plex Sans Thai',sans-serif;margin:0;}
-  img{max-width:100%;}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.7;font-size:calc(16px * var(--fs));overflow-x:hidden;transition:background-color .2s,color .2s}
+  ::selection{background:var(--accent);color:#fff}
+  a{color:var(--accent-2);text-decoration:none}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  img{max-width:100%;display:block}
+  .mono{font-family:var(--mono)}
+  .wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  section{padding:96px 0;border-top:1px solid var(--line)}
+  h1,h2,h3{margin:0;font-family:var(--head);text-wrap:balance}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease;}
-  .reveal.in-view{opacity:1;transform:translateY(0);}
-  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none;}}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);font-weight:600;display:flex;align-items:center;gap:10px}
+  .kicker::before{content:"";width:22px;height:1.5px;background:var(--accent)}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(26px,3.2vw,36px);font-weight:700;letter-spacing:-.02em;margin-top:10px}
+  .sec-head p{max-width:460px;color:var(--ink-2);margin:0;font-size:14.5px}
+  .tag{font-family:var(--mono);font-size:11px;padding:4px 10px;border:1px solid var(--line);background:var(--card-2);color:var(--ink-2);border-radius:999px;white-space:nowrap}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
 
-  .eyebrow{
-    font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;
-    text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--accent-2);
-    font-weight:600;
-  }
-  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 8px var(--accent);}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.02em;color:var(--ink)}
+  .mark{width:34px;height:34px;border-radius:10px;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:13px}
+  .links{display:flex;gap:26px;font-size:13.5px;font-weight:500}
+  .links a{color:var(--ink-2)} .links a:hover,.links a.on{color:var(--ink)}
+  .nav-r{display:flex;align-items:center;gap:8px}
+  .ctl{font-family:var(--mono);font-size:11px;color:var(--ink-2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer;line-height:1}
+  .ctl:hover{color:var(--ink);border-color:var(--accent)}
+  @media(max-width:960px){.links{display:none}}
 
-  /* ============ NAV ============ */
-  nav{position:sticky;top:0;z-index:50;background:rgba(8,11,18,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
-  :root[data-theme="light"] nav{background:rgba(238,241,246,.85);}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;gap:20px;}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;white-space:nowrap;}
-  .brand-mark{
-    width:34px;height:34px;border-radius:10px;background:var(--grad);color:#fff;
-    display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;
-    font-weight:700;font-size:14px;flex:0 0 auto;
-  }
-  .navlinks{display:flex;align-items:center;gap:30px;font-size:13.5px;font-weight:500;}
-  .navlinks a{color:var(--ink-dim);}
-  .navlinks a:hover{color:var(--ink);text-decoration:none;}
-  .navlinks a.active{color:var(--accent-2);}
-  .nav-right{display:flex;align-items:center;gap:10px;}
-  .nav-controls{display:flex;align-items:center;gap:6px;}
-  .nav-controls button{
-    font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);
-    background:transparent;border:1px solid var(--line);border-radius:999px;
-    padding:5px 8px;cursor:pointer;line-height:1;transition:.15s;
-  }
-  .nav-controls button:hover{color:var(--ink);border-color:var(--accent);}
-  .nav-controls .theme-btn{width:28px;text-align:center;}
-  .nav-controls select{
-    font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);
-    background:var(--bg);border:1px solid var(--line);border-radius:999px;
-    padding:5px 8px;cursor:pointer;line-height:1;
-  }
-  .nav-cta{
-    font-size:13px;font-weight:600;
-    border:1px solid var(--line);color:var(--ink);border-radius:999px;
-    padding:10px 20px;transition:.15s;white-space:nowrap;background:var(--bg-alt);
-  }
-  .nav-cta:hover{border-color:var(--accent);color:var(--accent-2);text-decoration:none;}
-  @media(max-width:900px){.navlinks a{display:none;}}
+  .btn{font-family:var(--body);font-size:14px;font-weight:600;padding:13px 24px;border-radius:999px;border:1px solid transparent;background:var(--grad);color:#fff;display:inline-flex;align-items:center;gap:8px;transition:.15s;cursor:pointer}
+  .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn.ghost{background:var(--card);border-color:var(--line-2);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--accent)}
+  .btn.sm{padding:9px 16px;font-size:13px}
 
-  /* ============ HERO ============ */
-  .hero{padding:80px 0 60px;position:relative;}
-  .hero .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
-  @media(max-width:900px){.hero .hero-grid{grid-template-columns:1fr;}}
-  .hero .role-tag{font-size:13px;color:var(--accent-2);margin-bottom:18px;font-weight:600;}
-  .hero h1{font-size:clamp(32px,4.4vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.14;text-transform:uppercase;}
-  .hero h1 .t1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
-  .hero p.lead{max-width:520px;color:var(--ink-dim);font-size:15.5px;margin-top:20px;}
-  .cta-row{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;}
-  .btn{font-family:'IBM Plex Sans Thai',sans-serif;font-size:14px;font-weight:600;padding:14px 26px;border-radius:999px;border:1px solid var(--accent);background:var(--grad);color:#fff;display:inline-flex;align-items:center;gap:8px;transition:.15s;box-shadow:var(--shadow);}
-  .btn:hover{filter:brightness(1.1);text-decoration:none;transform:translateY(-1px);}
-  .btn.outline{background:var(--bg-alt);border-color:var(--line);color:var(--ink);box-shadow:none;}
-  .btn.outline:hover{border-color:var(--accent);color:var(--accent-2);}
-  .contact-row{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--ink-dim);}
-  .contact-row a{color:var(--ink-dim);}
-  .contact-row a:hover{color:var(--accent-2);}
+  /* HERO */
+  .hero{padding:84px 0 72px;border-top:0;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,var(--accent-dim),transparent 65%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;position:relative}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .hero-grid>*{min-width:0} .hero h1{overflow-wrap:anywhere}
+  @media(max-width:560px){#fsBtn{display:none}.brand{font-size:13px}.metric{padding:18px}}
+  .status{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--ink-2);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px}
+  .status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 20%,transparent)}
+  .hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:22px 0 0}
+  .hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .lead{max-width:600px;color:var(--ink-2);font-size:16.5px;margin:22px 0 0}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
+  .facts a{color:var(--ink-2)} .facts a:hover{color:var(--accent-2)}
+  .portrait{position:relative;max-width:360px;width:100%;margin:0 auto}
+  .portrait .ph{aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:1px solid var(--line-2);background:var(--card);box-shadow:var(--shadow)}
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .chip{position:absolute;background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);font-size:12.5px;line-height:1.35}
+  .chip b{display:block;font-family:var(--head);font-size:15px}
+  .chip span{color:var(--ink-3);font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+  .chip.c1{left:-28px;top:12%} .chip.c2{right:-24px;bottom:10%}
+  @media(max-width:900px){.portrait{max-width:280px}.chip.c1{left:-8px}.chip.c2{right:-8px}}
 
-  .hero-visual{position:relative;display:flex;align-items:center;justify-content:center;padding:20px;}
-  .hero-photo-ring{
-    position:relative;width:100%;max-width:340px;aspect-ratio:1;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-  }
-  .hero-photo-ring::before{
-    content:"";position:absolute;inset:-14px;border-radius:50%;
-    border:1.5px solid var(--accent);opacity:.55;box-shadow:var(--glow);
-    animation:pulse-ring 4s ease-in-out infinite;
-  }
-  .hero-photo-ring::after{
-    content:"";position:absolute;inset:18px;border-radius:50%;
-    background:radial-gradient(circle at 50% 35%, var(--accent-dim), transparent 72%);
-  }
-  @keyframes pulse-ring{0%,100%{opacity:.4;transform:scale(1);}50%{opacity:.7;transform:scale(1.03);}}
-  .hero-photo{
-    position:relative;z-index:1;
-    width:86%;aspect-ratio:1;border-radius:50%;overflow:hidden;
-    border:2px solid var(--accent);background:var(--bg-alt);
-    display:flex;align-items:center;justify-content:center;
-    font-family:'JetBrains Mono',monospace;color:var(--ink-dim);font-size:12.5px;text-align:center;white-space:pre-line;
-  }
-  .hero-photo img{display:block;width:100%;height:100%;object-fit:cover;}
-  .hero-stat-card{
-    position:absolute;background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius-sm);
-    box-shadow:var(--shadow);padding:12px 18px;z-index:2;
-    display:flex;align-items:center;gap:10px;
-  }
-  .hero-stat-card .hs-dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;flex:0 0 auto;}
-  .hero-stat-card .hs-label{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.04em;}
-  .hero-stat-card .hs-val{font-size:13px;font-weight:600;color:var(--ink);}
-  .hs-1{top:2%;right:0;}
-  .hs-2{bottom:6%;right:-2%;}
-  @media(max-width:900px){
-    .hero-photo-ring{max-width:260px;}
-    .hs-1,.hs-2{position:static;margin:8px auto 0;width:max-content;}
-  }
+  /* METRICS */
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-top:64px;overflow:hidden}
+  .metric{padding:24px 26px;border-left:1px solid var(--line)} .metric:first-child{border-left:0}
+  .metric b{display:block;font-family:var(--head);font-size:clamp(28px,3vw,38px);font-weight:700;letter-spacing:-.02em}
+  .metric span{font-size:13px;color:var(--ink-2)}
+  @media(max-width:760px){.metrics{grid-template-columns:1fr 1fr}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid var(--line)}}
 
-  /* ============ SECTION HEAD ============ */
-  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:40px;flex-wrap:wrap;gap:12px;}
-  .sec-head h2{font-size:26px;font-weight:700;}
-  .sec-head .dim{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--accent-2);font-weight:600;}
-  .sec-head .dim a{color:var(--accent-2);}
+  /* PILLARS */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:960px){.pillars{grid-template-columns:1fr}}
+  .pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:14px;transition:border-color .15s,transform .15s}
+  .pillar:hover{border-color:var(--line-2);transform:translateY(-3px)}
+  .pillar .no{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+  .pillar .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent-2)}
+  .pillar h3{font-size:20px;font-weight:700}
+  .pillar p{margin:0;color:var(--ink-2);font-size:14px}
+  .pillar ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:13.5px;color:var(--ink)}
+  .pillar li{padding-left:20px;position:relative}
+  .pillar li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1.5px;background:var(--accent)}
+  .pillar .tags{margin-top:auto;padding-top:6px}
 
-  /* ============ TRACKS ============ */
-  .track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-  @media(max-width:1024px){.track-grid{grid-template-columns:1fr 1fr;}}
-  @media(max-width:720px){.track-grid{grid-template-columns:1fr;}}
-  .track{background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;transition:border-color .15s,transform .15s;}
-  .track:hover{border-color:var(--accent);transform:translateY(-3px);}
-  .track .tlabel{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;color:var(--accent-2);font-weight:600;}
-  .track h3{font-size:19px;margin-bottom:12px;font-weight:700;}
-  .track p{color:var(--ink-dim);margin:0 0 16px;font-size:14px;}
-  .tag-row{display:flex;flex-wrap:wrap;gap:7px;}
-  .tag{font-family:'JetBrains Mono',monospace;font-size:11px;padding:5px 12px;border:1px solid var(--line);background:var(--bg-alt-2);color:var(--ink-dim);border-radius:999px;}
+  /* WORK */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+  .filters button{font-family:var(--body);font-size:13px;font-weight:500;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+  .filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:1024px){.work{grid-template-columns:1fr 1fr}} @media(max-width:680px){.work{grid-template-columns:1fr}}
+  .wc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s;min-width:0}
+  .wc:hover{border-color:var(--line-2);transform:translateY(-4px)}
+  .wc.hide{display:none}
+  .wc .pv{aspect-ratio:16/10;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:var(--bg-2)}
+  .wc .pv img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .wc .pv .art{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--h) 35%,transparent),transparent 60%),linear-gradient(160deg,var(--bg-2),color-mix(in srgb,var(--h) 18%,var(--bg-2)))}
+  .wc .pv .art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--h) 30%,transparent) 1px,transparent 1px);background-size:16px 16px;opacity:.5}
+  .wc .pv .art svg{width:64px;height:64px;color:var(--h);position:relative;filter:drop-shadow(0 0 18px color-mix(in srgb,var(--h) 60%,transparent))}
+  .wc .pv .badge{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:10.5px;font-weight:600;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(6px);border:1px solid var(--line-2);border-radius:999px;padding:4px 10px;color:var(--ink)}
+  .wc .pv .live{left:auto;right:12px;color:var(--green)}
+  .wc .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+  .wc .cat{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);font-weight:600}
+  .wc h3{font-size:17px;font-weight:700;line-height:1.35}
+  .wc p{margin:0;color:var(--ink-2);font-size:13.5px}
+  .wc ul{margin:0;padding-left:16px;color:var(--ink-2);font-size:12.5px;display:grid;gap:3px}
+  .wc .ft{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:end;gap:10px}
+  .wc .go{flex:none;font-size:12.5px;font-weight:600;color:var(--accent-2);white-space:nowrap}
+  .wc .go:hover{text-decoration:underline}
 
-  /* ============ FEATURED WORK ============ */
-  .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
-  .work-card{
-    background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
-    box-shadow:var(--shadow);overflow:hidden;transition:border-color .15s,transform .15s;
-    display:flex;flex-direction:column;
-  }
-  .work-card:hover{border-color:var(--accent);transform:translateY(-4px);}
-  .work-card .wc-preview{
-    aspect-ratio:16/11;position:relative;overflow:hidden;
-    background:linear-gradient(150deg,var(--bg-alt-2) 0%, var(--accent-dim) 100%);
-    display:flex;align-items:flex-start;justify-content:flex-end;padding:14px;
-    border-bottom:1px solid var(--line);
-  }
-  .work-card .wc-preview::before{
-    content:"";position:absolute;inset:0;
-    background-image:radial-gradient(var(--line) 1px, transparent 1px);
-    background-size:18px 18px;opacity:.5;
-  }
-  .work-card .wc-preview .wc-glyph{
-    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-    font-size:44px;opacity:.35;
-  }
-  .work-card .wc-badge{
-    position:relative;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;
-    background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;
-    padding:5px 13px;color:var(--accent-2);box-shadow:var(--shadow);z-index:1;
-  }
-  .work-card .wc-body{padding:22px 24px;flex:1;display:flex;flex-direction:column;}
-  .work-card .wc-tag{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--accent-2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;font-weight:600;}
-  .work-card h3{font-size:17px;font-weight:700;margin-bottom:8px;}
-  .work-card p{color:var(--ink-dim);font-size:13.5px;margin:0 0 18px;flex:1;}
-  .work-card .wc-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;}
-  .work-card .wc-stack{display:flex;flex-wrap:wrap;gap:6px;}
-  .work-card .wc-stack .tag{font-size:10px;padding:4px 10px;}
-  .work-card .wc-arrow{
-    flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
-    display:flex;align-items:center;justify-content:center;color:var(--ink-dim);transition:.15s;background:var(--bg-alt-2);
-  }
-  .work-card:hover .wc-arrow{border-color:var(--accent);color:#fff;background:var(--grad);}
+  /* CASE STUDY */
+  .case{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,40px)}
+  .case h3{font-size:clamp(20px,2.4vw,26px);font-weight:700;margin:8px 0 6px}
+  .case .sub{color:var(--ink-2);font-size:14px;margin:0 0 26px}
+  .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.case-grid{grid-template-columns:1fr}}
+  .case-col{background:var(--card-2);border:1px solid var(--line);border-radius:var(--r-sm);padding:20px}
+  .case-col .lb{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+  .case-col:nth-child(1) .lb{color:var(--amber)} .case-col:nth-child(2) .lb{color:var(--accent-2)} .case-col:nth-child(3) .lb{color:var(--green)}
+  .case-col ul{margin:0;padding-left:16px;color:var(--ink-2);font-size:13.5px;display:grid;gap:6px}
+  .arch{margin-top:22px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+  .arch span{border:1px solid var(--line-2);background:var(--card-2);border-radius:8px;padding:6px 10px}
+  .arch i{font-style:normal;color:var(--ink-3)}
 
-  /* ============ SPLIT: TOOLS + STATS ============ */
-  .split-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch;}
-  @media(max-width:900px){.split-grid{grid-template-columns:1fr;}}
-  .panel{background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;}
-  .panel .panel-title{
-    font-size:14px;font-weight:700;
-    color:var(--ink);margin-bottom:22px;display:flex;align-items:center;gap:8px;
-  }
-  .panel .panel-title .pt-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);}
+  /* CAPABILITIES MATRIX */
+  .matrix{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .cell{background:var(--card);padding:24px;min-width:0}
+  .cell h3{font-size:14.5px;font-weight:700;margin-bottom:4px;font-family:var(--body)}
+  .cell .lvl{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+  .lvl.pro{color:var(--green)} .lvl.solid{color:var(--accent-2)} .lvl.work{color:var(--amber)}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--ink-3)}
+  .legend b{font-family:var(--mono);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
 
-  .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:24px;}
-  .tool-chip{
-    display:flex;align-items:center;gap:8px;padding:10px 12px;
-    background:var(--bg-alt-2);border:1px solid var(--line);border-radius:var(--radius-sm);
-    font-size:12px;color:var(--ink-dim);
-  }
-  .tool-chip .tc-icon{font-size:15px;flex:0 0 auto;}
+  /* EXPERIENCE */
+  .tl{position:relative;display:grid;gap:16px}
+  .xp{display:grid;grid-template-columns:170px 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+  @media(max-width:720px){.xp{grid-template-columns:1fr;gap:6px}}
+  .xp .when{font-family:var(--mono);font-size:12.5px;color:var(--accent-2);font-weight:600}
+  .xp .when small{display:block;color:var(--ink-3);font-weight:400;margin-top:2px}
+  .xp h3{font-size:18px;font-weight:700}
+  .xp .co{color:var(--ink-2);font-size:14px;margin:2px 0 14px}
+  .xp ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px;display:grid;gap:6px}
+  .win{margin-top:16px;padding:12px 16px;border-left:2px solid var(--amber);background:color-mix(in srgb,var(--amber) 9%,transparent);border-radius:0 10px 10px 0;font-size:13.5px}
+  .win b{color:var(--amber);font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:2px}
 
-  .skill-bars{display:flex;flex-direction:column;gap:16px;}
-  .skill-bar-row .sb-top{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:7px;}
-  .skill-bar-row .sb-name{color:var(--ink);font-weight:500;}
-  .skill-bar-row .sb-pct{font-family:'JetBrains Mono',monospace;color:var(--accent-2);font-weight:600;}
-  .skill-bar-track{height:6px;border-radius:999px;background:var(--line);overflow:hidden;}
-  .skill-bar-fill{height:100%;border-radius:999px;background:var(--grad);}
+  /* PROCESS */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+  @media(max-width:960px){.steps{grid-template-columns:1fr 1fr}} @media(max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-size:12px;color:var(--accent-2);font-weight:600}
+  .step h3{font-size:16px;font-weight:700;margin:8px 0 6px}
+  .step p{margin:0;color:var(--ink-2);font-size:13px;line-height:1.6}
 
-  .stat-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:100%;}
-  .stat-card{
-    background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
-    padding:24px;display:flex;flex-direction:column;justify-content:center;
-  }
-  .stat-card .stat-icon{
-    width:38px;height:38px;border-radius:50%;background:var(--accent-dim);color:var(--accent-2);
-    display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:16px;
-  }
-  .stat-card .stat-num{font-size:28px;font-weight:800;color:var(--ink);letter-spacing:-.02em;}
-  .stat-card .stat-label{font-size:12px;color:var(--ink-dim);margin-top:4px;}
+  /* EDUCATION */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:860px){.two{grid-template-columns:1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+  .panel h3{font-size:15px;font-family:var(--body);font-weight:700;margin-bottom:12px}
+  .edu{padding:14px 0;border-top:1px solid var(--line)} .edu:first-of-type{border-top:0;padding-top:0}
+  .edu b{display:block;font-size:14.5px}
+  .edu span{color:var(--ink-2);font-size:13px}
+  .edu .gpa{font-family:var(--mono);color:var(--accent-2);font-size:12px}
+  .check{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14px}
+  .check li{display:flex;gap:10px;align-items:flex-start}
+  .check li::before{content:"✓";color:var(--green);font-weight:700;flex:none}
 
-  /* ============ PROCESS ============ */
-  .process-row{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;position:relative;}
-  .process-row::before{
-    content:"";position:absolute;top:28px;left:4%;right:4%;height:1px;
-    background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 12px);z-index:0;
-  }
-  .process-step{position:relative;z-index:1;flex:1;text-align:center;display:flex;flex-direction:column;align-items:center;}
-  .process-step .ps-circle{
-    width:56px;height:56px;border-radius:50%;background:var(--bg-alt);border:1.5px solid var(--line);
-    display:flex;align-items:center;justify-content:center;font-size:19px;color:var(--accent-2);
-    box-shadow:var(--shadow);margin-bottom:16px;transition:.2s;
-  }
-  .process-step:hover .ps-circle{border-color:var(--accent);transform:scale(1.08);background:var(--accent-dim);}
-  .process-step .ps-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);margin-bottom:4px;font-weight:600;}
-  .process-step h3{font-size:13.5px;font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.02em;}
-  .process-step p{font-size:11.5px;color:var(--ink-dim);max-width:135px;margin:0;line-height:1.5;}
-  @media(max-width:900px){
-    .process-row{flex-direction:column;gap:26px;}
-    .process-row::before{display:none;}
-    .process-step p{max-width:280px;}
-  }
+  /* CONTACT */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+  @media(max-width:860px){.contact{grid-template-columns:1fr}}
+  .contact .big{background:var(--grad);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:16px}
+  .contact .big h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+  .contact .big p{margin:0;opacity:.9;font-size:15px;max-width:440px}
+  .contact .big .btn{background:#fff;color:#0B2A66;align-self:flex-start}
+  .clist{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 28px;display:flex;flex-direction:column}
+  .crow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+  .crow:first-child{border-top:0}
+  .crow span{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+  .crow b{font-weight:600;font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+  .copy{font-family:var(--mono);font-size:11px;color:var(--ink-2);background:var(--card-2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;margin-left:8px}
 
-  /* ============ SKILLS GRID (detailed) ============ */
-  .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;}
-  .skill-cell{background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;min-width:0;}
-  .skill-cell .sk-title{font-size:13px;font-weight:700;margin-bottom:14px;color:var(--ink);}
+  footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--ink-3);font-size:12.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 
-  /* ============ TIMELINE (experience) ============ */
-  .xp-item{
-    background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
-    display:grid;grid-template-columns:150px 1fr;gap:24px;padding:28px;margin-bottom:14px;
-  }
-  .xp-date{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent-2);padding-top:3px;font-weight:600;}
-  .xp-item h3{font-size:17px;font-weight:700;margin-bottom:4px;}
-  .xp-co{color:var(--ink-dim);font-size:13px;margin-bottom:12px;display:block;}
-  .xp-item ul{margin:0;padding-left:18px;color:var(--ink-dim);font-size:13.5px;}
-  .xp-item li{margin-bottom:7px;}
-  .achievement{margin-top:14px;padding:12px 16px;background:var(--accent-dim);border-left:2px solid var(--accent);border-radius:0 10px 10px 0;font-size:13px;color:var(--ink);}
+  /* PRESENTATION MODE: each section fills the screen, arrow keys step through */
+  body.present nav .links, body.present .no-present{display:none}
+  body.present section, body.present .hero{min-height:100vh;display:flex;align-items:center;scroll-margin-top:0}
+  body.present section > .wrap, body.present .hero > .wrap{width:100%}
+  .pbar{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:16px;z-index:60;display:none;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line-2);border-radius:999px;padding:6px 8px 6px 14px;box-shadow:var(--shadow);font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+  body.present .pbar{display:flex}
 
-  /* ============ PROJECTS (legacy blocks) ============ */
-  .project{border:1px solid var(--line);background:var(--bg-alt);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:14px;padding:26px;display:grid;grid-template-columns:50px 1fr;gap:20px;}
-  .project .pnum{font-family:'JetBrains Mono',monospace;color:var(--accent-2);font-size:13px;padding-top:4px;font-weight:600;}
-  .project h3{font-size:17px;font-weight:700;margin-bottom:8px;}
-  .project p{color:var(--ink-dim);margin:0;max-width:660px;font-size:13.5px;}
-
-  /* ============ CASE STUDY ============ */
-  .case-study{border:1px solid var(--line);background:var(--bg-alt);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px;}
-  .case-study .cs-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin-bottom:12px;font-weight:600;}
-  .case-study h3{font-size:20px;font-weight:700;margin-bottom:8px;}
-  .case-study .cs-sub{color:var(--ink-dim);font-size:13px;margin-bottom:26px;}
-  .cs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px;}
-  .cs-col{background:var(--bg-alt-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:20px;}
-  .cs-col .cs-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;color:var(--accent-2);font-weight:600;}
-  .cs-col p, .cs-col ul{color:var(--ink-dim);font-size:13px;margin:0;padding-left:0;list-style:none;}
-  .cs-col li{margin-bottom:8px;padding-left:14px;position:relative;}
-  .cs-col li::before{content:"–";position:absolute;left:0;color:var(--ink-dim);}
-  .cs-stack{display:flex;flex-wrap:wrap;gap:8px;}
-  @media(max-width:720px){.cs-grid{grid-template-columns:1fr;}}
-
-  /* ============ EDUCATION ============ */
-  .edu-item{padding:18px 0;border-top:1px solid var(--line);}
-  .edu-item:first-child{border-top:none;}
-  .edu-item h3{font-size:15px;font-weight:700;margin-bottom:4px;}
-  .edu-item .edu-sub{color:var(--ink-dim);font-size:13px;font-family:'JetBrains Mono',monospace;}
-
-  /* ============ CERTIFICATES ============ */
-  .cert-marquee{width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);}
-  .cert-track{display:flex;gap:18px;width:max-content;will-change:transform;animation:cert-scroll 40s linear infinite;}
-  .cert-marquee:hover .cert-track{animation-play-state:paused;}
-  .cert-card{flex:0 0 auto;width:250px;border:1px solid var(--line);background:var(--bg-alt);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;}
-  .cert-card img{display:block;width:250px;height:170px;object-fit:cover;background:#0B0D11;}
-  .cert-card .cert-cap{padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);border-top:1px solid var(--line);}
-  @keyframes cert-scroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
-  .cert-add{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
-  .cert-add input[type=file]{display:none;}
-  .cert-hint{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);}
-
-  /* ============ FAQ ============ */
-  .faq-item{border-top:1px solid var(--line);}
-  .faq-item:last-child{border-bottom:1px solid var(--line);}
-  .faq-q{
-    width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
-    background:none;border:none;text-align:left;cursor:pointer;
-    padding:20px 0;font-family:'IBM Plex Sans Thai',sans-serif;font-size:15.5px;font-weight:600;color:var(--ink);
+  @media print{
+    nav,.pbar,.filters,.cta,.no-print{display:none!important}
+    body{background:#fff;color:#000}
+    section{padding:28px 0;break-inside:avoid}
+    .reveal{opacity:1;transform:none}
   }
-  .faq-q .faq-icon{flex:0 0 auto;font-family:'JetBrains Mono',monospace;color:var(--accent-2);font-size:18px;transition:transform .2s;}
-  .faq-item.open .faq-q .faq-icon{transform:rotate(45deg);}
-  .faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;}
-  .faq-a p{color:var(--ink-dim);margin:0 0 20px;max-width:720px;font-size:14px;}
-  .faq-item.open .faq-a{max-height:240px;}
-
-  /* ============ TESTIMONIALS ============ */
-  .testi-carousel{max-width:800px;margin:0 auto;text-align:center;}
-  .testi-slides{position:relative;min-height:220px;}
-  .testi-slide{
-    display:none;background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
-    box-shadow:var(--shadow);padding:36px 40px;
-  }
-  .testi-slide.active{display:block;animation:fade-in .3s ease;}
-  @keyframes fade-in{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
-  .testi-quote-mark{font-size:30px;color:var(--accent-2);line-height:1;margin-bottom:10px;font-family:Georgia,serif;}
-  .testi-quote{color:var(--ink-dim);font-size:15px;line-height:1.75;margin:0 0 20px;}
-  .testi-placeholder{font-style:italic;opacity:.75;}
-  .testi-who{display:flex;align-items:center;justify-content:center;gap:12px;}
-  .testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--bg-alt-2);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);flex-shrink:0;}
-  .testi-name{font-size:13.5px;font-weight:700;color:var(--ink);}
-  .testi-role{font-size:12px;color:var(--ink-dim);}
-  .testi-dots{display:flex;justify-content:center;gap:8px;margin-top:22px;}
-  .testi-dot{width:8px;height:8px;border-radius:50%;background:var(--line);border:none;cursor:pointer;padding:0;transition:.15s;}
-  .testi-dot.active{background:var(--accent);width:22px;border-radius:999px;}
-
-  /* ============ CONTACT ============ */
-  .contact{padding-top:88px;padding-bottom:100px;}
-  .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start;}
-  @media(max-width:900px){.contact-grid{grid-template-columns:1fr;}}
-  .contact-info{position:relative;}
-  .contact-info h2{font-size:30px;margin-bottom:14px;font-weight:800;}
-  .contact-info p{color:var(--ink-dim);margin:0 0 26px;max-width:400px;font-size:14.5px;}
-  .contact-list{display:flex;flex-direction:column;gap:16px;font-size:13.5px;}
-  .contact-list .cl-row{display:flex;align-items:center;gap:12px;color:var(--ink-dim);}
-  .contact-list .cl-icon{
-    width:34px;height:34px;border-radius:50%;background:var(--accent-dim);color:var(--accent-2);
-    display:flex;align-items:center;justify-content:center;flex:0 0 auto;font-size:14px;
-  }
-  .contact-list a{color:var(--ink-dim);}
-  .contact-list a:hover{color:var(--accent-2);}
-  .contact-form{
-    background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
-    padding:32px;
-  }
-  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-  @media(max-width:500px){.field-row{grid-template-columns:1fr;}}
-  .field{margin-bottom:16px;}
-  .field label{
-    display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;
-    letter-spacing:.08em;color:var(--ink-dim);text-transform:uppercase;margin-bottom:8px;
-  }
-  .field input,.field select,.field textarea{
-    width:100%;background:var(--bg-alt-2);border:1px solid var(--line);
-    color:var(--ink);font-family:'IBM Plex Sans Thai',sans-serif;font-size:14px;
-    padding:12px 14px;border-radius:var(--radius-sm);
-  }
-  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
-  .field textarea{min-height:110px;resize:vertical;}
-  .form-submit{
-    width:100%;font-family:'IBM Plex Sans Thai',sans-serif;font-size:14px;font-weight:700;
-    padding:15px 22px;border-radius:999px;border:1px solid var(--accent);
-    background:var(--grad);color:#fff;cursor:pointer;transition:.15s;box-shadow:var(--shadow);
-  }
-  .form-submit:hover{filter:brightness(1.1);}
-  .form-submit:disabled{opacity:.5;cursor:not-allowed;}
-  .form-status{font-family:'JetBrains Mono',monospace;font-size:12px;margin-top:14px;min-height:18px;}
-  .form-status.ok{color:var(--accent-2);}
-  .form-status.err{color:#ff6b6b;}
-
-  /* ============ FOOTER ============ */
-  footer{border-top:1px solid var(--line);padding:36px 0;}
-  .footer-grid{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
-  .footer-brand{display:flex;align-items:center;gap:10px;}
-  .footer-links{display:flex;gap:24px;font-size:13px;color:var(--ink-dim);flex-wrap:wrap;}
-  .footer-links a{color:var(--ink-dim);}
-  .footer-links a:hover{color:var(--accent-2);}
-  .footer-copy{text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-dim);margin-top:24px;padding-top:24px;border-top:1px solid var(--line);}
-  .scroll-top{
-    width:38px;height:38px;border-radius:50%;background:var(--bg-alt);border:1px solid var(--line);
-    display:flex;align-items:center;justify-content:center;color:var(--ink-dim);flex:0 0 auto;transition:.15s;
-  }
-  .scroll-top:hover{border-color:var(--accent);color:var(--accent-2);text-decoration:none;}
-
-  @media(max-width:720px){
-    .xp-item{grid-template-columns:1fr;gap:8px;}
-    .project{grid-template-columns:1fr;}
-    section{padding:60px 0;}
-  }
-  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}}
 </style>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01M10 6.5h8M10 17.5h8"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6M14 4l-4 16"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/></symbol>
+  <symbol id="i-party" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4a1.5 1.5 0 1 0 0-.01M7 21l3-6 3 2 1 5M5 12l3-3 4 1 3 3 3 1"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></symbol>
+</svg>
+
 <nav>
   <div class="wrap">
-    <div class="brand">
-      <div class="brand-mark">SP</div>
-      SUMET PHUPHAKDEE
+    <a class="brand" href="#top"><span class="mark">SP</span>SUMET PHUPHAKDEE</a>
+    <div class="links">
+      <a href="#about">ความเชี่ยวชาญ</a>
+      <a href="#work">ผลงาน</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#experience">ประสบการณ์</a>
+      <a href="#contact">ติดต่อ</a>
     </div>
-    <div class="navlinks">
-      <a href="#hero" class="active">HOME</a>
-      <a href="#tracks">ABOUT</a>
-      <a href="#work">WORK</a>
-      <a href="#process">PROCESS</a>
-      <a href="#skills">SKILLS</a>
-      <a href="#testimonials">TESTIMONIALS</a>
-      <a href="#contact">CONTACT</a>
-    </div>
-    <div class="nav-right">
-      <div class="nav-controls">
-        <button type="button" class="theme-btn" id="themeToggle" aria-label="สลับโหมดมืด/สว่าง" title="สลับโหมดมืด/สว่าง">◐</button>
-        <select id="fsSelect" aria-label="ปรับขนาดตัวอักษร" title="ปรับขนาดตัวอักษร">
-          <option value="0.9">เล็ก</option>
-          <option value="1" selected>ปกติ</option>
-          <option value="1.15">ใหญ่</option>
-          <option value="1.3">ใหญ่มาก</option>
-        </select>
-      </div>
-      <a class="nav-cta" href="#contact">มาคุยงานกัน →</a>
+    <div class="nav-r">
+      <button class="ctl" id="presentBtn" title="โหมดนำเสนอ — ใช้ปุ่มลูกศรเลื่อนทีละหัวข้อ">▶ นำเสนอ</button>
+      <button class="ctl" id="themeBtn" aria-label="สลับโหมดมืด/สว่าง">◐</button>
+      <button class="ctl" id="fsBtn" aria-label="ขนาดตัวอักษร">A±</button>
     </div>
   </div>
 </nav>
 
-<header class="hero" id="hero">
+<header class="hero" id="top">
   <div class="wrap">
     <div class="hero-grid">
-      <div class="hero-main">
-        <div class="role-tag mono">HI, I'M SUMET 👋</div>
-        <h1>FROM <span class="t1">MACHINES</span> TO <span class="t1">NETWORKS</span><br>TO CODE — I KEEP<br>SYSTEMS RUNNING.</h1>
+      <div>
+        <span class="status"><i></i>Open to Work · Full-time &amp; Freelance</span>
+        <h1>From <em>machines</em> to <em>networks</em> to <em>software</em> — I keep systems running.</h1>
         <p class="lead">
-          วิศวกรคอมพิวเตอร์ อายุ 28 ปี ประสบการณ์ตรงด้านติดตั้ง/commissioning เครื่องจักรอุตสาหกรรม
-          ระบบไฟฟ้า เครือข่าย IT ในโรงงาน และพัฒนาเว็บด้วย AI พร้อมเดินทางไปติดตั้งและซัพพอร์ตหน้างานทั้งในและต่างประเทศ
+          สุเมธ ภูภักดี · วิศวกรคอมพิวเตอร์ ประสบการณ์ 6+ ปีในโรงงานอุตสาหกรรม ตั้งแต่ติดตั้ง/commissioning เครื่องจักร
+          วางระบบเครือข่ายทั้งโรงงาน ไปจนถึงออกแบบและพัฒนาระบบเว็บ-แอปแบบ full-stack ที่ใช้งานจริง
+          โดยใช้ AI เป็นเครื่องมือเร่งการส่งมอบงาน
         </p>
-        <div class="contact-row">
-          <a href="mailto:sumetphuphakdee@gmail.com">✉ sumetphuphakdee@gmail.com</a>
-          <a href="tel:0927700263">☎ 092-770-0263</a>
-          <span>📍 Prachinburi, Thailand</span>
-          <span>🛂 Passport Ready</span>
-        </div>
-        <div class="cta-row">
+        <div class="cta">
           <a class="btn" href="#work">ดูผลงาน →</a>
-          <a class="btn outline" href="#contact">ติดต่องาน</a>
+          <a class="btn ghost" href="Resume%20Sumet%20Phuphakdee%20(ENG).pdf" target="_blank" rel="noopener">📄 Resume (PDF)</a>
+        </div>
+        <div class="facts">
+          <span>📍 Prachinburi, Thailand</span>
+          <span>🛂 Passport Ready · พร้อมเดินทาง</span>
+          <span>🗣 Thai (Native) · English (Working)</span>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-photo-ring">
-          <div class="hero-photo mono">
-            <img src="assets/profile.jpg" alt="Sumet Phuphakdee" onerror="this.style.display='none';this.parentElement.textContent='รอรูปโปรไฟล์\nวางไฟล์ที่ assets/profile.jpg';">
-          </div>
-          <div class="hero-stat-card hs-1">
-            <div class="hs-dot"></div>
-            <div>
-              <div class="hs-label">Available for</div>
-              <div class="hs-val">Work &amp; Freelance</div>
-            </div>
-          </div>
-          <div class="hero-stat-card hs-2">
-            <div class="hs-dot"></div>
-            <div>
-              <div class="hs-label">Location</div>
-              <div class="hs-val">Prachinburi · Open to Travel</div>
-            </div>
-          </div>
-        </div>
+      <div class="portrait">
+        <div class="ph"><img src="assets/profile.jpg" alt="Sumet Phuphakdee"></div>
+        <div class="chip c1"><span>Current role</span><b>IT Engineer</b>STARTEAM Global</div>
+        <div class="chip c2"><span>Target role</span><b>Field Service Engineer</b>Electrical &amp; Automation</div>
       </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><b>6+ ปี</b><span>ทำงานในโรงงานอุตสาหกรรม</span></div>
+      <div class="metric"><b>3</b><span>บริษัท · Canon, STARTEAM, ACS</span></div>
+      <div class="metric"><b>12+</b><span>ระบบซอฟต์แวร์ที่สร้างเอง</span></div>
+      <div class="metric"><b>1st</b><span>IT staff ผู้วางระบบโรงงานใหม่</span></div>
     </div>
   </div>
 </header>
 
-<section id="tracks">
+<section id="about">
   <div class="wrap reveal">
     <div class="sec-head">
-      <h2>สายงานที่ผมทำ</h2>
-      <div class="dim mono">TRACKS</div>
+      <div><div class="kicker">What I do</div><h2>สามความเชี่ยวชาญ ในคนเดียว</h2></div>
+      <p>เข้าใจทั้งหน้างานจริง โครงสร้างพื้นฐาน และซอฟต์แวร์ — จึงเชื่อมเครื่องจักร เครือข่าย และข้อมูลเข้าด้วยกันได้ครบวงจร</p>
     </div>
-    <div class="track-grid">
-      <div class="track">
-        <div class="tlabel">Track 01 · Field Service</div>
+    <div class="pillars">
+      <article class="pillar">
+        <div class="no">01 — FIELD SERVICE</div>
+        <div class="ic"><svg width="24" height="24"><use href="#i-gear"/></svg></div>
         <h3>Machine Installation &amp; Commissioning</h3>
-        <p>
-          ติดตั้ง/commissioning เครื่องจักรอุตสาหกรรม ทดสอบและตรวจรับระบบก่อนส่งมอบ
-          อ่านแบบไฟฟ้า/wiring ได้ พร้อมประสานงานและเดินทางร่วมกับทีมวิศวกรต่างประเทศ
-        </p>
-        <div class="tag-row">
-          <span class="tag">Machine Installation</span><span class="tag">Commissioning</span>
-          <span class="tag">Electrical/Wiring Diagram</span><span class="tag">AutoCAD (2D)</span>
-        </div>
-      </div>
-      <div class="track">
-        <div class="tlabel">Track 02 · Infrastructure</div>
-        <h3>Network, Server &amp; IT Support</h3>
-        <p>
-          ดูแลระบบเครือข่ายและเซิร์ฟเวอร์ในโรงงานอุตสาหกรรม ตั้งแต่ติดตั้งอุปกรณ์ ตั้งค่า Firewall/Server
-          ไปจนถึงดูแลระบบ CCTV และ Access Control
-        </p>
-        <div class="tag-row">
-          <span class="tag">Cisco / H3C</span><span class="tag">FortiGate</span>
-          <span class="tag">Windows Server</span><span class="tag">VMware / Hyper-V</span>
-        </div>
-      </div>
-      <div class="track">
-        <div class="tlabel">Track 03 · Programmer</div>
-        <h3>AI-Assisted Web Development</h3>
-        <p>
-          ใช้เครื่องมือ AI ช่วยออกแบบและพัฒนาเว็บไซต์ ตั้งแต่ landing page, portfolio, ไปจนถึงระบบ dashboard
-          เชื่อมต่อฐานข้อมูล ส่งมอบงานได้เร็วขึ้นโดยยังคงคุณภาพโค้ด
-        </p>
-        <div class="tag-row">
-          <span class="tag">AI-Assisted Coding</span><span class="tag">HTML/CSS/JS</span>
-          <span class="tag">Database Integration</span><span class="tag">Dashboards</span>
-        </div>
-      </div>
+        <p>ติดตั้งและตรวจรับเครื่องจักรการผลิต ทำงานร่วมกับทีมวิศวกรต่างประเทศและผู้รับเหมาตั้งแต่ต้นจนส่งมอบ</p>
+        <ul>
+          <li>Testing &amp; operational validation ก่อนส่งมอบ</li>
+          <li>อ่านแบบไฟฟ้า / wiring diagram / AutoCAD 2D</li>
+          <li>Preventive &amp; corrective maintenance</li>
+          <li>ความปลอดภัยหน้างาน · PPE · Zero Accident</li>
+        </ul>
+        <div class="tags"><span class="tag">Commissioning</span><span class="tag">Electrical</span><span class="tag">AutoCAD</span></div>
+      </article>
+      <article class="pillar">
+        <div class="no">02 — INFRASTRUCTURE</div>
+        <div class="ic"><svg width="24" height="24"><use href="#i-net"/></svg></div>
+        <h3>Network, Server &amp; Security</h3>
+        <p>วางและดูแลระบบ IT ทั้งโรงงาน ตั้งแต่สายแลน สวิตช์ ไฟร์วอลล์ เซิร์ฟเวอร์ ไปจนถึงกล้องและระบบเข้า-ออก</p>
+        <ul>
+          <li>Cisco / H3C switching · FortiGate firewall</li>
+          <li>Windows Server · VMware · Hyper-V · Linux</li>
+          <li>CCTV · Face Scan · Access Control</li>
+          <li>ISO 9001 / ISO 27001 compliance</li>
+        </ul>
+        <div class="tags"><span class="tag">Cisco</span><span class="tag">FortiGate</span><span class="tag">VMware</span></div>
+      </article>
+      <article class="pillar">
+        <div class="no">03 — SOFTWARE</div>
+        <div class="ic"><svg width="24" height="24"><use href="#i-code"/></svg></div>
+        <h3>Full-stack &amp; AI-Assisted Development</h3>
+        <p>ออกแบบและสร้างระบบที่ใช้งานจริง ตั้งแต่เว็บแอป แดชบอร์ดเรียลไทม์ แอปมือถือ ไปจนถึงแอปเดสก์ท็อป AI</p>
+        <ul>
+          <li>Next.js · React · TypeScript · Node.js</li>
+          <li>Prisma · PostgreSQL · SQLite · Firebase</li>
+          <li>Real-time (SSE) · REST API · JWT auth</li>
+          <li>Integrate LLM APIs (Claude / Gemini) เข้าระบบ</li>
+        </ul>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Prisma</span><span class="tag">Electron</span></div>
+      </article>
     </div>
   </div>
 </section>
@@ -576,716 +361,342 @@
 <section id="work">
   <div class="wrap reveal">
     <div class="sec-head">
-      <h2>ผลงานเด่น</h2>
-      <div class="dim mono"><a href="#projects">ดูโปรเจกต์ Infrastructure →</a></div>
+      <div><div class="kicker">Selected work</div><h2>ผลงานที่สร้างและใช้งานจริง</h2></div>
+      <p>ทุกระบบออกแบบ เขียนโค้ด ทดสอบ และ deploy เอง — บางส่วนเปิดให้ทดลองได้ทันที</p>
     </div>
-    <div class="work-grid">
-      <div class="work-card">
-        <div class="wc-preview">
-          <span class="wc-glyph">🏘️</span>
-          <span class="wc-badge">Full Stack</span>
-        </div>
-        <div class="wc-body">
-          <div class="wc-tag">WEB APP</div>
-          <h3>ระบบบริหารจัดการนิติบุคคลหมู่บ้าน</h3>
-          <p>Role-based access, แจ้งบิลค่าส่วนกลางอัตโนมัติ, แจ้งซ่อม/ร้องเรียน และปุ่ม SOS แบบเรียลไทม์</p>
-          <div class="wc-footer">
-            <div class="wc-stack">
-              <span class="tag">Next.js</span><span class="tag">Prisma</span>
-            </div>
-            <a class="wc-arrow" href="https://village-juristic-management-system.vercel.app" target="_blank" rel="noopener" aria-label="เปิด Live Demo">→</a>
-          </div>
-        </div>
-      </div>
 
-      <div class="work-card">
-        <div class="wc-preview">
-          <span class="wc-glyph">📡</span>
-          <span class="wc-badge">Dashboard</span>
-        </div>
-        <div class="wc-body">
-          <div class="wc-tag">DEMO</div>
-          <h3>NOC Dashboard — Infrastructure Monitor</h3>
-          <p>แดชบอร์ดจำลองสำหรับมอนิเตอร์เครือข่าย/เซิร์ฟเวอร์แบบเรียลไทม์ สร้างด้วย Vanilla JS ล้วน</p>
-          <div class="wc-footer">
-            <div class="wc-stack">
-              <span class="tag">JavaScript</span><span class="tag">SVG</span>
-            </div>
-            <a class="wc-arrow" href="noc-dashboard-demo.html" target="_blank" rel="noopener" aria-label="เปิด Live Demo">→</a>
-          </div>
-        </div>
-      </div>
+    <div class="filters no-print" id="filters">
+      <button class="on" data-f="all">ทั้งหมด</button>
+      <button data-f="web">Web App</button>
+      <button data-f="data">Dashboard &amp; Data</button>
+      <button data-f="ai">AI &amp; Desktop</button>
+      <button data-f="demo">Live Demo</button>
+    </div>
 
-      <div class="work-card">
-        <div class="wc-preview">
-          <span class="wc-glyph">🎟️</span>
-          <span class="wc-badge">Web App</span>
+    <div class="work" id="workGrid">
+      <article class="wc" data-c="web demo">
+        <div class="pv"><img src="assets/village-preview.png" alt="Village Juristic Management System" loading="lazy"><span class="badge">Full-stack</span><span class="badge live">● LIVE</span></div>
+        <div class="bd">
+          <div class="cat">Web App · Property</div>
+          <h3>ระบบบริหารนิติบุคคลหมู่บ้าน</h3>
+          <p>บิลค่าส่วนกลางอัตโนมัติ แจ้งซ่อม/ร้องเรียน และปุ่ม SOS แบบเรียลไทม์ แยกสิทธิ์ลูกบ้าน / นิติ / รปภ.</p>
+          <div class="ft"><div class="tags"><span class="tag">Next.js</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span></div><a class="go" href="https://village-juristic-management-system.vercel.app" target="_blank" rel="noopener">เปิดดู ↗</a></div>
         </div>
-        <div class="wc-body">
-          <div class="wc-tag">DEMO</div>
+      </article>
+
+      <article class="wc" data-c="data web">
+        <div class="pv"><div class="art" style="--h:#3DDC97"><svg><use href="#i-chart"/></svg></div><span class="badge">Real-time</span></div>
+        <div class="bd">
+          <div class="cat">Dashboard · Trading Data</div>
+          <h3>TradePulse — แพลตฟอร์มติดตามพอร์ตเทรด</h3>
+          <p>เชื่อมข้อมูลจาก MetaTrader 5 หลายบัญชีผ่าน bridge ที่เขียนเอง แสดงกราฟและสถิติแบบเรียลไทม์</p>
+          <ul><li>MQL5 EA ส่งข้อมูลเข้า API · กราฟ lightweight-charts</li><li>Self-hosted + health-check รีสตาร์ทอัตโนมัติ · สำรองฐานข้อมูลตามเวลา</li></ul>
+          <div class="ft"><div class="tags"><span class="tag">Next.js 16</span><span class="tag">Prisma</span><span class="tag">MQL5</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="web">
+        <div class="pv"><div class="art" style="--h:#FF4FA3"><svg><use href="#i-party"/></svg></div><span class="badge">Event Platform</span></div>
+        <div class="bd">
+          <div class="cat">Web App · Live Event</div>
+          <h3>Party Night — ระบบงานเลี้ยงบริษัท</h3>
+          <p>ลงทะเบียนพนักงาน จับฉลากบนเวทีแบบ 3D โหวตประกวด ขอเพลงคาราโอเกะ และส่งข้อความขึ้นจอผ่าน QR</p>
+          <ul><li>จอเวที / จอแอดมิน / มือถือ sync กันแบบเรียลไทม์</li><li>คิวเพลง YouTube ต่อเนื่อง · ลดเสียงเพลงอัตโนมัติเมื่อมีคนพูด</li></ul>
+          <div class="ft"><div class="tags"><span class="tag">Node.js</span><span class="tag">SSE</span><span class="tag">three.js</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="ai">
+        <div class="pv"><div class="art" style="--h:#B48CFF"><svg><use href="#i-bot"/></svg></div><span class="badge">Desktop · AI</span></div>
+        <div class="bd">
+          <div class="cat">Desktop App · AI Assistant</div>
+          <h3>Irin — ผู้ช่วย AI 3D บนเดสก์ท็อป</h3>
+          <p>ตัวละคร 3D ที่คุยโต้ตอบ อ่านเอกสาร และช่วยงานบนเครื่อง เลือกสมองได้ทั้ง Claude / Gemini / โมเดลในเครื่อง</p>
+          <ul><li>ตัวติดตั้ง Windows + ช่องทางอัปเดต beta/stable</li><li>Watchdog ดูแลให้โปรแกรมทำงานต่อเนื่อง</li></ul>
+          <div class="ft"><div class="tags"><span class="tag">Electron</span><span class="tag">three.js</span><span class="tag">LLM API</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="web">
+        <div class="pv"><div class="art" style="--h:#FFB547"><svg><use href="#i-home"/></svg></div><span class="badge">Web + Mobile</span></div>
+        <div class="bd">
+          <div class="cat">SaaS · Rental</div>
+          <h3>RentFlow — จัดการบ้านเช่าและหอพัก</h3>
+          <p>รวมผู้เช่า สัญญา บิล และใบเสร็จไว้ที่เดียว แทนการใช้ Excel + LINE + สมุดแยกกัน</p>
+          <div class="ft"><div class="tags"><span class="tag">Next.js API</span><span class="tag">Expo / React Native</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="web">
+        <div class="pv"><div class="art" style="--h:#6FC6FF"><svg><use href="#i-home"/></svg></div><span class="badge">Community</span></div>
+        <div class="bd">
+          <div class="cat">Web App · Community</div>
+          <h3>BaanRao — แพลตฟอร์มชุมชนที่อยู่อาศัย</h3>
+          <p>ระบบสมาชิกหลายระดับ บริการดูแลสัตว์เลี้ยง คำขอพิเศษ และอัปโหลดไฟล์ รองรับทั้ง cloud และ self-host</p>
+          <div class="ft"><div class="tags"><span class="tag">Next.js</span><span class="tag">Prisma</span><span class="tag">Vercel Blob</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="ai web">
+        <div class="pv"><div class="art" style="--h:#3DDC97"><svg><use href="#i-run"/></svg></div><span class="badge">Gamified · AI</span></div>
+        <div class="bd">
+          <div class="cat">Web App · Health</div>
+          <h3>FitQuest — ออกกำลังกายแบบเกม</h3>
+          <p>ดึงกิจกรรมจาก Strava มาเป็นคะแนนและภารกิจ ใช้ AI วิเคราะห์อาหาร และแจ้งเตือนผ่าน Telegram bot</p>
+          <div class="ft"><div class="tags"><span class="tag">Node.js</span><span class="tag">Claude API</span><span class="tag">Strava</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="data">
+        <div class="pv"><div class="art" style="--h:#FF5A5F"><svg><use href="#i-video"/></svg></div><span class="badge">Cloud</span></div>
+        <div class="bd">
+          <div class="cat">Dashboard · Social Ops</div>
+          <h3>TikTok Ops Mission Control</h3>
+          <p>แดชบอร์ดวิเคราะห์และวางแผนคอนเทนต์ ดึงข้อมูลผ่าน TikTok API บน Cloud Functions</p>
+          <div class="ft"><div class="tags"><span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">Cloud Functions</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="data ai">
+        <div class="pv"><div class="art" style="--h:#FFB547"><svg><use href="#i-gauge"/></svg></div><span class="badge">Monitoring</span></div>
+        <div class="bd">
+          <div class="cat">Tool · Monitoring</div>
+          <h3>Claude Usage Monitor</h3>
+          <p>หน้าจอมอนิเตอร์การใช้งาน AI แบบเรียลไทม์ กราฟรายสัปดาห์ เข้าถึงจากภายนอกผ่าน tunnel พร้อมรหัสผ่านและกันเดารหัส</p>
+          <div class="ft"><div class="tags"><span class="tag">Node.js</span><span class="tag">SSE</span><span class="tag">Cloudflare Tunnel</span></div></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="data demo">
+        <div class="pv"><img src="assets/noc-preview-full.png" alt="NOC Dashboard" loading="lazy"><span class="badge">Demo</span><span class="badge live">● LIVE</span></div>
+        <div class="bd">
+          <div class="cat">Dashboard · Infrastructure</div>
+          <h3>NOC Dashboard</h3>
+          <p>แดชบอร์ดจำลองการมอนิเตอร์เครือข่ายและเซิร์ฟเวอร์ — สะท้อนงาน infrastructure ที่ทำจริงในโรงงาน</p>
+          <div class="ft"><div class="tags"><span class="tag">JavaScript</span><span class="tag">SVG</span></div><a class="go" href="noc-dashboard-demo.html" target="_blank" rel="noopener">เปิดดู ↗</a></div>
+        </div>
+      </article>
+
+      <article class="wc" data-c="web demo">
+        <div class="pv"><img src="assets/queue-preview-full.png" alt="QueueEasy" loading="lazy"><span class="badge">Demo</span><span class="badge live">● LIVE</span></div>
+        <div class="bd">
+          <div class="cat">Web App · Retail</div>
           <h3>QueueEasy — ระบบจองคิวร้านค้า</h3>
-          <p>ระบบจองคิวออนไลน์พร้อมแจ้งเตือนเรียลไทม์ผ่าน Notification API สำหรับร้านค้าขนาดเล็ก-กลาง</p>
-          <div class="wc-footer">
-            <div class="wc-stack">
-              <span class="tag">JavaScript</span><span class="tag">Notification API</span>
-            </div>
-            <a class="wc-arrow" href="queue-booking-demo.html" target="_blank" rel="noopener" aria-label="เปิด Live Demo">→</a>
-          </div>
+          <p>จองคิวออนไลน์พร้อมแจ้งเตือนเมื่อใกล้ถึงคิว สำหรับร้านค้าขนาดเล็ก-กลาง</p>
+          <div class="ft"><div class="tags"><span class="tag">JavaScript</span><span class="tag">Notification API</span></div><a class="go" href="queue-booking-demo.html" target="_blank" rel="noopener">เปิดดู ↗</a></div>
         </div>
-      </div>
+      </article>
+
+      <article class="wc" data-c="web demo">
+        <div class="pv"><div class="art" style="--h:#3C8CFF"><svg><use href="#i-doc"/></svg></div><span class="badge">Demo</span><span class="badge live">● LIVE</span></div>
+        <div class="bd">
+          <div class="cat">Tool · Business</div>
+          <h3>Quotation Builder</h3>
+          <p>สร้างใบเสนอราคาพร้อมคำนวณภาษีและส่วนลดอัตโนมัติ พร้อมพิมพ์ส่งลูกค้า</p>
+          <div class="ft"><div class="tags"><span class="tag">JavaScript</span></div><a class="go" href="quotation-builder-demo.html" target="_blank" rel="noopener">เปิดดู ↗</a></div>
+        </div>
+      </article>
     </div>
 
-    <div class="case-study" style="margin-top:28px;">
-      <div class="cs-tag">CASE STUDY</div>
-      <h3>ระบบบริหารจัดการนิติบุคคลหมู่บ้าน</h3>
-      <p class="cs-sub">Full-stack web app (Next.js / TypeScript / Prisma / PostgreSQL) — ตัวอย่างการคิดกระบวนการแก้ปัญหาไม่ใช่แค่ผลลัพธ์สุดท้าย</p>
+    <div class="case">
+      <div class="kicker">Case study</div>
+      <h3>Party Night — ระบบงานเลี้ยงที่ต้องไม่ล่มต่อหน้าคนทั้งบริษัท</h3>
+      <p class="sub">โจทย์: ทำให้งานเลี้ยงปีใหม่ทั้งงาน ตั้งแต่ลงทะเบียนจนจับรางวัล ควบคุมได้จากจุดเดียว และใช้ได้จากมือถือทุกเครือข่าย</p>
+      <div class="case-grid">
+        <div class="case-col"><div class="lb">Problem</div><ul><li>ลงทะเบียน จับฉลาก โหวต และเพลง แยกกันหลายเครื่องมือ</li><li>จอเวทีต้องเปลี่ยนตามพิธีกรทันที ห้ามค้าง</li><li>ผู้ร่วมงานใช้มือถือจากเน็ตหลายเครือข่าย</li></ul></div>
+        <div class="case-col"><div class="lb">Solution</div><ul><li>เซิร์ฟเวอร์เดียว 3 หน้าจอ: พนักงาน / เวที / แอดมิน</li><li>Sync แบบ SSE + polling สำรองเมื่อผ่าน tunnel</li><li>ระบบเฝ้าระวังรีสตาร์ทเซิร์ฟเวอร์อัตโนมัติทุก 2 นาที</li></ul></div>
+        <div class="case-col"><div class="lb">Result</div><ul><li>สแกน QR เดียวเข้าร่วมได้ทุกกิจกรรม</li><li>คิวเพลงและข้อความเล่นต่อเนื่องโดยไม่ต้องมีคนคุม</li><li>เพิ่มฟีเจอร์ตามคำขอได้ภายในวันเดียว</li></ul></div>
+      </div>
+      <div class="arch"><span>📱 มือถือ (QR)</span><i>→</i><span>Cloudflare Tunnel</span><i>→</i><span>Node.js server</span><i>→</i><span>📺 จอเวที</span><span>🎛 แอดมิน</span></div>
+    </div>
+  </div>
+</section>
 
-      <div class="cs-grid">
-        <div class="cs-col">
-          <div class="cs-label">Problem</div>
+<section id="skills">
+  <div class="wrap reveal">
+    <div class="sec-head">
+      <div><div class="kicker">Capabilities</div><h2>ทักษะทางเทคนิค</h2></div>
+      <p>จัดตามระดับการใช้งานจริง ไม่ใช่เปอร์เซ็นต์ประเมินตัวเอง</p>
+    </div>
+    <div class="matrix">
+      <div class="cell"><h3>Machine &amp; Equipment</h3><div class="lvl pro">ใช้งานประจำ</div><div class="tags"><span class="tag">Installation</span><span class="tag">Commissioning</span><span class="tag">Testing &amp; Validation</span><span class="tag">Troubleshooting</span><span class="tag">PM / CM</span></div></div>
+      <div class="cell"><h3>Network &amp; Security</h3><div class="lvl pro">ใช้งานประจำ</div><div class="tags"><span class="tag">Cisco</span><span class="tag">H3C</span><span class="tag">FortiGate</span><span class="tag">LAN cabling</span><span class="tag">CCTV</span><span class="tag">Access Control</span></div></div>
+      <div class="cell"><h3>Server &amp; Virtualization</h3><div class="lvl pro">ใช้งานประจำ</div><div class="tags"><span class="tag">Windows Server 2016–2019</span><span class="tag">VMware</span><span class="tag">Hyper-V</span><span class="tag">Linux</span><span class="tag">Microsoft 365</span></div></div>
+      <div class="cell"><h3>Web &amp; Backend</h3><div class="lvl solid">สร้างระบบจริงหลายตัว</div><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">REST</span><span class="tag">SSE</span><span class="tag">JWT</span></div></div>
+      <div class="cell"><h3>Data &amp; Cloud</h3><div class="lvl solid">สร้างระบบจริงหลายตัว</div><div class="tags"><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">Firebase</span><span class="tag">Vercel</span><span class="tag">Cloudflare</span></div></div>
+      <div class="cell"><h3>AI &amp; Automation</h3><div class="lvl solid">สร้างระบบจริงหลายตัว</div><div class="tags"><span class="tag">Claude / Gemini API</span><span class="tag">AI-assisted coding</span><span class="tag">PowerShell</span><span class="tag">Task Scheduler</span><span class="tag">MQL5</span></div></div>
+      <div class="cell"><h3>Desktop &amp; Mobile</h3><div class="lvl work">มีผลงาน</div><div class="tags"><span class="tag">Electron</span><span class="tag">Expo / React Native</span><span class="tag">three.js</span></div></div>
+      <div class="cell"><h3>Drawing &amp; Docs</h3><div class="lvl work">มีผลงาน</div><div class="tags"><span class="tag">AutoCAD 2D</span><span class="tag">Electrical diagram</span><span class="tag">Installation report</span><span class="tag">ISO documents</span></div></div>
+    </div>
+    <div class="legend"><span><b style="color:var(--green)">ใช้งานประจำ</b> — ทำเป็นงานหลักทุกวัน</span><span><b style="color:var(--accent-2)">สร้างระบบจริง</b> — ส่งมอบแล้วหลายโปรเจกต์</span><span><b style="color:var(--amber)">มีผลงาน</b> — ใช้ในโปรเจกต์จริงอย่างน้อยหนึ่งตัว</span></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap reveal">
+    <div class="sec-head">
+      <div><div class="kicker">Experience</div><h2>ประสบการณ์ทำงาน</h2></div>
+    </div>
+    <div class="tl">
+      <div class="xp">
+        <div class="when">2023 — ปัจจุบัน<small>Prachinburi</small></div>
+        <div>
+          <h3>IT Engineer</h3>
+          <div class="co">STARTEAM Global (Thailand) Co., Ltd.</div>
           <ul>
-            <li>นิติบุคคลหมู่บ้านจัดเก็บค่าส่วนกลางด้วยกระดาษและ Excel ตรวจสอบสลิปโอนเงินด้วยมือ เสี่ยงข้อมูลตกหล่น</li>
-            <li>ลูกบ้านไม่มีช่องทางแจ้งซ่อม/ร้องเรียน/ติดตามสถานะบิลของตัวเองแบบเรียลไทม์</li>
+            <li>ดูแลเครื่องจักร ระบบการผลิต และเครือข่ายสื่อสารทั้งโรงงาน แก้ปัญหาหน้างาน</li>
+            <li>ร่วมติดตั้ง ทดสอบ และตรวจรับอุปกรณ์ ควบคุมผู้รับเหมาระหว่าง installation &amp; commissioning</li>
+            <li>ประสานงานกับทีมวิศวกรต่างประเทศ และเชื่อมระบบเครื่องจักรเข้ากับ IT infrastructure</li>
+            <li>ดูแล CCTV, Face Scan, Access Control พร้อมจัดทำเอกสารและรายงานการติดตั้ง</li>
+            <li>รักษามาตรฐาน ISO 9001, ISO 27001 และความปลอดภัยโรงงาน (Zero Accident, PPE)</li>
           </ul>
+          <div class="win"><b>Key achievement</b>วางระบบสนับสนุนเครื่องจักรและ IT ทั้งหมดของโรงงานไทยในฐานะ IT คนแรก และลด downtime ด้วยการปรับกระบวนการมอนิเตอร์และตอบสนองปัญหา</div>
         </div>
-        <div class="cs-col">
-          <div class="cs-label">Solution</div>
+      </div>
+      <div class="xp">
+        <div class="when">2020 — 2023<small>Prachinburi</small></div>
+        <div>
+          <h3>Programmer (Infrastructure)</h3>
+          <div class="co">Canon Prachinburi (Thailand) Ltd.</div>
           <ul>
-            <li>ออกแบบ role-based access control แยกสิทธิ์ resident / staff / security ผ่าน JWT</li>
-            <li>ระบบแจ้งบิลอัตโนมัติ + โมดูลแจ้งซ่อม ร้องเรียน และปุ่ม SOS แจ้งเหตุด่วนแบบ live</li>
-          </ul>
-        </div>
-        <div class="cs-col">
-          <div class="cs-label">Result</div>
-          <ul>
-            <li>ลดขั้นตอนตรวจสอบสลิปโอนเงินที่ทำด้วยมือทั้งหมด</li>
-            <li>ลูกบ้านติดตามสถานะเรื่องแจ้งซ่อม/ร้องเรียนได้เองโดยไม่ต้องโทรถามนิติ</li>
+            <li>ดูแลเซิร์ฟเวอร์ storage และเครือข่ายที่รองรับสายการผลิต ตรวจสอบและมอนิเตอร์ระบบ</li>
+            <li>ดูแลระบบ VMware, Hyper-V, Windows และ Linux ทั้ง cloud และเครื่องจริง</li>
+            <li>พัฒนา Production Dashboard เชื่อมฐานข้อมูลเพื่อแสดงผลการผลิตแบบเรียลไทม์</li>
+            <li>ดูแลระบบความปลอดภัยภายในและ CCTV ประสานงานกับแผนกต่าง ๆ</li>
           </ul>
         </div>
       </div>
-
-      <div class="cs-stack">
-        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">JWT Auth</span>
+      <div class="xp">
+        <div class="when">2019<small>Internship</small></div>
+        <div>
+          <h3>Technical Support (Intern – Vendor)</h3>
+          <div class="co">Absolute Communication Systems</div>
+          <ul>
+            <li>ติดตั้งระบบเครือข่าย/สื่อสารหน้างาน เข้าหัวสาย LAN ตั้งค่าสวิตช์และเราเตอร์</li>
+            <li>ติดตั้ง ทดสอบ และ commissioning ก่อนส่งมอบ รวมถึงติดตั้ง CCTV</li>
+            <li>ใช้เครื่องมือ crimping, cable tester, multimeter ตามมาตรฐานความปลอดภัย</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills-overview" style="border-top:1px solid var(--line);">
+<section id="process">
   <div class="wrap reveal">
-    <div class="split-grid">
+    <div class="sec-head">
+      <div><div class="kicker">How I work</div><h2>วิธีทำงาน — ใช้ได้ทั้งหน้างานและซอฟต์แวร์</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Survey</h3><p>สำรวจหน้างาน/ความต้องการจริง ก่อนเลือกเครื่องมือ</p></div>
+      <div class="step"><h3>Plan</h3><p>วางแผนติดตั้งหรือสถาปัตยกรรมระบบ กำหนดขอบเขตชัดเจน</p></div>
+      <div class="step"><h3>Build</h3><p>ติดตั้ง/พัฒนาเป็นรอบสั้น ๆ ใช้ AI เร่งงานซ้ำ ๆ</p></div>
+      <div class="step"><h3>Validate</h3><p>ทดสอบกับการใช้งานจริง ตรวจรับก่อนส่งมอบ</p></div>
+      <div class="step"><h3>Support</h3><p>ส่งมอบพร้อมเอกสาร มอนิเตอร์ และดูแลต่อเนื่อง</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap reveal">
+    <div class="sec-head"><div><div class="kicker">Background</div><h2>การศึกษาและความพร้อม</h2></div></div>
+    <div class="two">
       <div class="panel">
-        <div class="panel-title"><span class="pt-dot"></span>Tools &amp; Skills</div>
-        <div class="tool-grid">
-          <div class="tool-chip"><span class="tc-icon">🔌</span>Cisco / H3C</div>
-          <div class="tool-chip"><span class="tc-icon">🛡️</span>FortiGate</div>
-          <div class="tool-chip"><span class="tc-icon">🖥️</span>Windows Server</div>
-          <div class="tool-chip"><span class="tc-icon">☁️</span>VMware / Hyper-V</div>
-          <div class="tool-chip"><span class="tc-icon">📷</span>CCTV / Access Ctrl</div>
-          <div class="tool-chip"><span class="tc-icon">📐</span>AutoCAD 2D</div>
-          <div class="tool-chip"><span class="tc-icon">🗄️</span>SQL Server</div>
-          <div class="tool-chip"><span class="tc-icon">🤖</span>AI-Assisted Dev</div>
-          <div class="tool-chip"><span class="tc-icon">🧰</span>Cable Tools</div>
-        </div>
-        <div class="skill-bars">
-          <div class="skill-bar-row">
-            <div class="sb-top"><span class="sb-name">Network &amp; Infrastructure</span><span class="sb-pct mono">90%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="sb-top"><span class="sb-name">Machine Installation &amp; Commissioning</span><span class="sb-pct mono">85%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <div class="sb-top"><span class="sb-name">AI-Assisted Web Development</span><span class="sb-pct mono">80%</span></div>
-            <div class="skill-bar-track"><div class="skill-bar-fill" style="width:80%"></div></div>
-          </div>
-        </div>
+        <h3>การศึกษา</h3>
+        <div class="edu"><b>ปริญญาตรี วิศวกรรมคอมพิวเตอร์</b><span>มหาวิทยาลัยราชภัฏมหาสารคาม</span> · <span class="gpa">GPA 3.37</span></div>
+        <div class="edu"><b>ปวส. เทคโนโลยีคอมพิวเตอร์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.62</span></div>
+        <div class="edu"><b>ปวช. อิเล็กทรอนิกส์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.31</span></div>
       </div>
-
       <div class="panel">
-        <div class="panel-title"><span class="pt-dot"></span>Impact by the Numbers</div>
-        <div class="stat-grid-2">
-          <div class="stat-card">
-            <div class="stat-icon">🏭</div>
-            <div class="stat-num mono">3+</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-icon">💼</div>
-            <div class="stat-num mono">3+</div>
-            <div class="stat-label">Projects Delivered</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-icon">🏢</div>
-            <div class="stat-num mono">3</div>
-            <div class="stat-label">Companies Worked</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-icon">✅</div>
-            <div class="stat-num mono">ISO</div>
-            <div class="stat-label">9001 / 27001 Compliant</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="process" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head" style="justify-content:center;text-align:center;flex-direction:column;">
-      <h2>ขั้นตอนการทำงาน</h2>
-      <div class="dim mono">MY PROCESS</div>
-    </div>
-    <div class="process-row">
-      <div class="process-step">
-        <div class="ps-circle">🔍</div>
-        <div class="ps-num">01</div>
-        <h3>Discover</h3>
-        <p>ทำความเข้าใจโจทย์ ขอบเขตงาน และเป้าหมายของลูกค้า</p>
-      </div>
-      <div class="process-step">
-        <div class="ps-circle">📋</div>
-        <div class="ps-num">02</div>
-        <h3>Plan</h3>
-        <p>วางสถาปัตยกรรมระบบ เลือก stack และวางแผนขั้นตอน</p>
-      </div>
-      <div class="process-step">
-        <div class="ps-circle">✏️</div>
-        <div class="ps-num">03</div>
-        <h3>Design</h3>
-        <p>ออกแบบ wireframe, UI/UX และโครงสร้างฐานข้อมูล</p>
-      </div>
-      <div class="process-step">
-        <div class="ps-circle">&lt;/&gt;</div>
-        <div class="ps-num">04</div>
-        <h3>Develop</h3>
-        <p>เขียนโค้ด/ติดตั้งระบบจริง โดยใช้ AI ช่วยเร่งความเร็ว</p>
-      </div>
-      <div class="process-step">
-        <div class="ps-circle">✔️</div>
-        <div class="ps-num">05</div>
-        <h3>Test</h3>
-        <p>ทดสอบการใช้งาน ตรวจสอบบั๊ก และประสิทธิภาพระบบ</p>
-      </div>
-      <div class="process-step">
-        <div class="ps-circle">🚀</div>
-        <div class="ps-num">06</div>
-        <h3>Deploy</h3>
-        <p>ส่งมอบงาน ติดตั้งใช้งานจริง และซัพพอร์ตหลังส่งมอบ</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>ทักษะทางเทคนิคโดยละเอียด</h2>
-      <div class="dim mono">TECHNICAL SKILLS</div>
-    </div>
-    <div class="skill-grid">
-      <div class="skill-cell">
-        <div class="sk-title">Machine &amp; Equipment Support</div>
-        <div class="tag-row">
-          <span class="tag">Machine Installation &amp; Commissioning</span><span class="tag">Testing &amp; Validation</span>
-          <span class="tag">Industrial Troubleshooting</span><span class="tag">Preventive &amp; Corrective Maintenance</span>
-        </div>
-      </div>
-      <div class="skill-cell">
-        <div class="sk-title">CAD &amp; Technical Drawing</div>
-        <div class="tag-row">
-          <span class="tag">AutoCAD (Basic 2D)</span><span class="tag">Electrical Diagram Interpretation</span>
-          <span class="tag">Machine Layout Review</span><span class="tag">Installation Planning</span>
-        </div>
-      </div>
-      <div class="skill-cell">
-        <div class="sk-title">Network &amp; Infrastructure</div>
-        <div class="tag-row">
-          <span class="tag">Cisco / H3C</span><span class="tag">FortiGate Firewall</span>
-          <span class="tag">Windows Server 2016–2019</span><span class="tag">VMware / Hyper-V</span><span class="tag">Microsoft 365 / SQL Server</span>
-        </div>
-      </div>
-      <div class="skill-cell">
-        <div class="sk-title">Industrial &amp; Security Systems</div>
-        <div class="tag-row">
-          <span class="tag">CCTV</span><span class="tag">Access Control</span><span class="tag">Face Scan</span><span class="tag">ISO Compliance</span>
-        </div>
-      </div>
-      <div class="skill-cell">
-        <div class="sk-title">AI-Assisted Technical Support</div>
-        <div class="tag-row">
-          <span class="tag">AI-Assisted Troubleshooting</span><span class="tag">Documentation</span><span class="tag">Error Log Analysis</span>
-        </div>
-      </div>
-      <div class="skill-cell">
-        <div class="sk-title">Field &amp; Customer Support</div>
-        <div class="tag-row">
-          <span class="tag">Site Survey &amp; Installation Prep</span><span class="tag">Customer Technical Support</span>
-          <span class="tag">Work with Overseas Engineers</span><span class="tag">Technical Documentation &amp; Reporting</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>ประสบการณ์ทำงาน</h2>
-      <div class="dim mono">WORK EXPERIENCE</div>
-    </div>
-
-    <div class="xp-item">
-      <div class="xp-date mono">2023 – Present</div>
-      <div>
-        <h3>IT Engineer</h3>
-        <span class="xp-co">STARTEAM Global (Thailand) Co., Ltd.</span>
-        <ul>
-          <li>Support manufacturing equipment, production systems, and plant-wide network/communication infrastructure; perform on-site troubleshooting</li>
-          <li>Participate in equipment deployment, testing, and operational validation; supervise contractors during installation and commissioning</li>
-          <li>Coordinate with overseas engineering teams during installation and technical support activities</li>
-          <li>Maintain CCTV, Face Scan, and Access Control systems; provide technical documentation, installation reports, and operational support</li>
-          <li>Ensure compliance with ISO9001, ISO27001, and factory safety standards (Zero Accident Culture, PPE)</li>
-        </ul>
-        <div class="achievement">🏆 Established complete equipment-support infrastructure as first IT staff at the Thailand plant; reduced downtime by improving monitoring and response processes</div>
-      </div>
-    </div>
-
-    <div class="xp-item">
-      <div class="xp-date mono">2020 – 2023</div>
-      <div>
-        <h3>Programmer (Infrastructure)</h3>
-        <span class="xp-co">Canon Prachinburi (Thailand) Ltd.</span>
-        <ul>
-          <li>Maintained servers, storage, and network systems supporting manufacturing operations; performed system audits and infrastructure monitoring</li>
-          <li>Supported VMware, Hyper-V, Windows, and Linux systems; managed cloud and physical servers</li>
-          <li>Maintained internal security systems and CCTV; provided on-site technical troubleshooting</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="xp-item">
-      <div class="xp-date mono">2019</div>
-      <div>
-        <h3>Technical Support (Intern – Vendor)</h3>
-        <span class="xp-co">Absolute Communication Systems</span>
-        <ul>
-          <li>Supported on-site installation of network/communication systems; installed and terminated LAN cables, configured switches and routers</li>
-          <li>Assisted in equipment setup, testing, and commissioning before handover; installed CCTV and basic security systems</li>
-          <li>Used cable crimping tools, cable testers, and multimeters; followed safety regulations and PPE requirements</li>
+        <h3>ความพร้อมในการทำงาน</h3>
+        <ul class="check">
+          <li>พร้อมเดินทางติดตั้ง/commissioning ทั้งในและต่างประเทศ (มี Passport)</li>
+          <li>สื่อสารภาษาอังกฤษในงานกับทีมวิศวกรต่างชาติได้</li>
+          <li>พื้นฐานอิเล็กทรอนิกส์ + ไฟฟ้า เรียนรู้แบบไฮดรอลิก/เครื่องกลได้เร็ว</li>
+          <li>ทำงานตามมาตรฐาน ISO และความปลอดภัยโรงงาน</li>
+          <li>เปิดรับงานประจำ และงานอิสระด้านพัฒนาระบบ</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="projects" style="border-top:1px solid var(--line);">
+<section id="contact">
   <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>โปรเจกต์ Infrastructure</h2>
-      <div class="dim mono">INFRASTRUCTURE PROJECTS</div>
-    </div>
-
-    <div class="project">
-      <div class="pnum mono">01</div>
-      <div>
-        <h3>Factory IT &amp; Equipment Infrastructure Setup (Thailand Plant)</h3>
-        <p>Established complete IT and equipment-support infrastructure for a new manufacturing plant; coordinated installation with overseas teams and contractors; supported production system deployment, testing, and integration.</p>
+    <div class="contact">
+      <div class="big">
+        <div class="kicker" style="color:#fff">Let's talk</div>
+        <h2>มองหาวิศวกรที่ลงหน้างานได้ และสร้างระบบเองได้?</h2>
+        <p>ยินดีพูดคุยทั้งตำแหน่ง Field Service / Service Engineer และงานพัฒนาระบบ</p>
+        <a class="btn" href="Resume%20Sumet%20Phuphakdee%20(ENG).pdf" target="_blank" rel="noopener">📄 ดาวน์โหลด Resume</a>
       </div>
-    </div>
-
-    <div class="project">
-      <div class="pnum mono">02</div>
-      <div>
-        <h3>Production Dashboard System</h3>
-        <p>Developed and maintained a production dashboard for manufacturing monitoring; integrated database and reporting systems for real-time visualization.</p>
+      <div class="clist">
+        <div class="crow"><div><span>Email</span><br><b><a href="mailto:sumetphuphakdee@gmail.com">sumetphuphakdee@gmail.com</a></b></div><button class="copy no-print" data-copy="sumetphuphakdee@gmail.com">คัดลอก</button></div>
+        <div class="crow"><div><span>Phone</span><br><b><a href="tel:0927700263">092-770-0263</a></b></div><button class="copy no-print" data-copy="0927700263">คัดลอก</button></div>
+        <div class="crow"><div><span>Location</span><br><b>Prachinburi, Thailand · พร้อมเดินทาง</b></div></div>
+        <div class="crow"><div><span>Status</span><br><b style="color:var(--green)">● Open to Work &amp; Freelance</b></div></div>
       </div>
-    </div>
-
-    <div class="project">
-      <div class="pnum mono">03</div>
-      <div>
-        <h3>Access Control &amp; CCTV System Deployment</h3>
-        <p>Installed and configured security and access control systems; supported troubleshooting and ongoing maintenance.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="education" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>การศึกษา</h2>
-      <div class="dim mono">EDUCATION</div>
-    </div>
-
-    <div class="edu-item">
-      <h3>Bachelor's Degree in Computer Engineering</h3>
-      <div class="edu-sub">Rajabhat Maha Sarakham University · GPA 3.37</div>
-    </div>
-    <div class="edu-item">
-      <h3>High Vocational Certificate in Computer Technology</h3>
-      <div class="edu-sub">Kalasin Technical College · GPA 3.62</div>
-    </div>
-    <div class="edu-item">
-      <h3>Vocational Certificate in Electronics</h3>
-      <div class="edu-sub">Kalasin Technical College · GPA 3.31</div>
-    </div>
-    <div class="edu-item">
-      <h3>Languages</h3>
-      <div class="edu-sub">Thai — Native · English — Basic Communication (Working with Foreign Teams)</div>
-    </div>
-  </div>
-</section>
-
-<section id="certificates" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>ใบรับรอง / ประกาศนียบัตร</h2>
-      <div class="dim mono">CERTIFICATES</div>
-    </div>
-
-    <div class="cert-marquee">
-      <div class="cert-track" id="certTrack"></div>
-    </div>
-
-    <div class="cert-add">
-      <label class="btn outline" for="certUpload">+ เพิ่มรูปใบรับรอง</label>
-      <input type="file" id="certUpload" accept="image/*" multiple>
-      <span class="cert-hint">รองรับ JPG / PNG · แสดงผลชั่วคราวในเบราว์เซอร์นี้ · วางไฟล์จริงไว้ที่โฟลเดอร์ certificates/ เพื่อให้ติดถาวร</span>
-    </div>
-  </div>
-</section>
-
-<section id="faq" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head">
-      <h2>คำถามที่พบบ่อย</h2>
-      <div class="dim mono">FAQ</div>
-    </div>
-
-    <div class="faq-list">
-      <div class="faq-item">
-        <button type="button" class="faq-q">
-          <span>รับงานอิสระ (Freelance) หรือรับเฉพาะงานประจำ?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a"><p>รับทั้งสองแบบครับ เปิดรับงานประจำ (พิจารณาเปลี่ยนงาน) ควบคู่กับงานอิสระ ทั้งสาย Field Service / Infrastructure และสาย Programmer (พัฒนาเว็บด้วย AI)</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-q">
-          <span>คิดค่าบริการงานอิสระอย่างไร?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a"><p>ขึ้นอยู่กับขอบเขตงานจริง (scope) เช่น จำนวนหน้า/ฟีเจอร์ ระบบหลังบ้าน การเชื่อมต่อฐานข้อมูล หรือความซับซ้อนของระบบเครือข่าย แนะนำให้ทักมาคุยรายละเอียดงานก่อน แล้วจะประเมินราคาและระยะเวลาให้ชัดเจนเป็นกรณีไป</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-q">
-          <span>ใช้เวลาส่งมอบงานประมาณเท่าไหร่?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a"><p>งานเว็บไซต์ขนาดเล็ก-กลางส่วนใหญ่ใช้เวลาประมาณ 1-3 สัปดาห์ ขึ้นอยู่กับความซับซ้อนของระบบและจำนวนรอบแก้ไข ส่วนงาน Infrastructure จะประเมินตามหน้างานจริง เช่น ขนาดพื้นที่ติดตั้งและจำนวนอุปกรณ์</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-q">
-          <span>รับงานนอกพื้นที่ / ต่างจังหวัด / ต่างประเทศหรือไม่?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a"><p>งานสาย Programmer ทำงานทางไกล (remote) ได้ทั้งหมด ส่วนงานสาย Field Service / Infrastructure พร้อมเดินทางไปติดตั้ง/commissioning ทั้งในและต่างประเทศ (Passport Ready)</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-q">
-          <span>ใช้ AI ช่วยเขียนโค้ด แล้วคุณภาพงานเป็นอย่างไร?</span>
-          <span class="faq-icon">+</span>
-        </button>
-        <div class="faq-a"><p>ใช้ AI เป็นเครื่องมือช่วยเร่งความเร็วในการพัฒนา แต่ทุกส่วนของโค้ดจะถูกตรวจสอบ ทดสอบ และปรับแก้โดยผมเองก่อนส่งมอบ เพื่อให้มั่นใจว่าใช้งานได้จริงและตรงตามความต้องการของลูกค้า</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="testimonials" style="border-top:1px solid var(--line);">
-  <div class="wrap reveal">
-    <div class="sec-head" style="justify-content:center;text-align:center;flex-direction:column;">
-      <h2>เสียงจากผู้ร่วมงาน</h2>
-      <div class="dim mono">TESTIMONIALS</div>
-    </div>
-
-    <div class="testi-carousel">
-      <div class="testi-slides" id="testiSlides">
-        <div class="testi-slide active">
-          <div class="testi-quote-mark">"</div>
-          <p class="testi-quote testi-placeholder">พื้นที่นี้เตรียมไว้สำหรับคำแนะนำจากหัวหน้างานหรือลูกค้าที่เคยร่วมงานกัน — จะอัปเดตเร็วๆ นี้</p>
-          <div class="testi-who">
-            <div class="testi-avatar">?</div>
-            <div>
-              <div class="testi-name">รอเพิ่มข้อมูล</div>
-              <div class="testi-role">ตำแหน่ง / บริษัท</div>
-            </div>
-          </div>
-        </div>
-        <div class="testi-slide">
-          <div class="testi-quote-mark">"</div>
-          <p class="testi-quote testi-placeholder">พื้นที่นี้เตรียมไว้สำหรับคำแนะนำจากหัวหน้างานหรือลูกค้าที่เคยร่วมงานกัน — จะอัปเดตเร็วๆ นี้</p>
-          <div class="testi-who">
-            <div class="testi-avatar">?</div>
-            <div>
-              <div class="testi-name">รอเพิ่มข้อมูล</div>
-              <div class="testi-role">ตำแหน่ง / บริษัท</div>
-            </div>
-          </div>
-        </div>
-        <div class="testi-slide">
-          <div class="testi-quote-mark">"</div>
-          <p class="testi-quote testi-placeholder">พื้นที่นี้เตรียมไว้สำหรับคำแนะนำจากหัวหน้างานหรือลูกค้าที่เคยร่วมงานกัน — จะอัปเดตเร็วๆ นี้</p>
-          <div class="testi-who">
-            <div class="testi-avatar">?</div>
-            <div>
-              <div class="testi-name">รอเพิ่มข้อมูล</div>
-              <div class="testi-role">ตำแหน่ง / บริษัท</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="testi-dots" id="testiDots"></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact" style="border-top:1px solid var(--line);">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="eyebrow">GET IN TOUCH</div>
-        <h2>มาคุยเรื่องงานกันไหม?</h2>
-        <p>เปิดรับทั้งงานประจำและงานอิสระ ทั้งสาย Field Service / Infrastructure และสาย Programmer (พัฒนาเว็บด้วย AI)</p>
-        <div class="contact-list">
-          <div class="cl-row"><div class="cl-icon">✉</div><a href="mailto:sumetphuphakdee@gmail.com">sumetphuphakdee@gmail.com</a></div>
-          <div class="cl-row"><div class="cl-icon">☎</div><a href="tel:0927700263">092-770-0263</a></div>
-          <div class="cl-row"><div class="cl-icon">📍</div><span>Prachinburi, Thailand</span></div>
-          <div class="cl-row"><div class="cl-icon">🟢</div><span>Open to Work &amp; Freelance</span></div>
-        </div>
-      </div>
-
-      <form id="contactForm" class="contact-form">
-        <div class="field-row">
-          <div class="field">
-            <label for="cf-name">ชื่อ</label>
-            <input id="cf-name" name="name" type="text" required autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="cf-email">อีเมล</label>
-            <input id="cf-email" name="email" type="email" required autocomplete="email">
-          </div>
-        </div>
-        <div class="field-row">
-          <div class="field">
-            <label for="cf-type">ประเภทงาน</label>
-            <select id="cf-type" name="project_type">
-              <option value="">เลือกประเภทงาน</option>
-              <option value="fulltime">งานประจำ (Full-time)</option>
-              <option value="freelance">งานอิสระ (Freelance)</option>
-              <option value="field">Field Service / ติดตั้งเครื่องจักร</option>
-              <option value="web">พัฒนาเว็บไซต์</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="cf-subject">หัวข้อ</label>
-            <input id="cf-subject" name="subject" type="text">
-          </div>
-        </div>
-        <div class="field">
-          <label for="cf-message">ข้อความ</label>
-          <textarea id="cf-message" name="message" required></textarea>
-        </div>
-        <button type="submit" class="form-submit" id="cf-submit">ส่งข้อความ →</button>
-        <div class="form-status" id="cf-status" role="status" aria-live="polite"></div>
-      </form>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="brand-mark">SP</div>
-        <div>
-          <div style="font-weight:700;font-size:14px;">SUMET PHUPHAKDEE</div>
-          <div style="font-size:11.5px;color:var(--ink-dim);">Field Service Engineer &amp; AI-Assisted Developer</div>
-        </div>
-      </div>
-      <div class="footer-links">
-        <a href="#hero">Home</a>
-        <a href="#tracks">About</a>
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <a class="scroll-top" href="#hero" aria-label="กลับขึ้นด้านบน">↑</a>
-    </div>
-    <div class="footer-copy">© 2569 SUMET PHUPHAKDEE — ALL RIGHTS RESERVED</div>
-  </div>
+  <div class="wrap"><span>© 2569 Sumet Phuphakdee</span><span class="mono">Field Service · Infrastructure · Software</span><a href="#top">↑ กลับด้านบน</a></div>
 </footer>
 
+<div class="pbar"><span id="pPos">1 / 1</span><button class="ctl" id="pPrev">←</button><button class="ctl" id="pNext">→</button><button class="ctl" id="pExit">✕ ออก</button></div>
+
 <script>
-  // theme (dark/light) + font-size controls
-  (function(){
-    const root = document.documentElement;
-    const themeBtn = document.getElementById("themeToggle");
-    const fsSelect = document.getElementById("fsSelect");
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+  const root = document.documentElement;
 
-    function applyTheme(theme){
-      root.setAttribute("data-theme", theme);
-      localStorage.setItem("theme", theme);
-      themeBtn.textContent = theme === "light" ? "◑" : "◐";
-    }
-    function applyFontScale(scale){
-      root.style.setProperty("--font-scale", scale);
-      localStorage.setItem("fontScale", scale);
-      fsSelect.value = scale;
-    }
+  // theme + font size
+  const setTheme = (t) => { root.dataset.theme = t; store.set('theme', t); };
+  setTheme(store.get('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  document.getElementById('themeBtn').onclick = () => setTheme(root.dataset.theme === 'light' ? 'dark' : 'light');
+  const scales = [1, 1.12, 1.25, .92]; let si = Math.max(0, scales.indexOf(+store.get('fs')));
+  const setFs = () => { root.style.setProperty('--fs', scales[si]); store.set('fs', scales[si]); };
+  setFs(); document.getElementById('fsBtn').onclick = () => { si = (si + 1) % scales.length; setFs(); };
 
-    const savedTheme = localStorage.getItem("theme")
-      || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-    applyTheme(savedTheme);
+  // reveal on scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }) : null;
+  document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : el.classList.add('in'));
 
-    const savedScale = parseFloat(localStorage.getItem("fontScale")) || 1;
-    applyFontScale(savedScale);
+  // active nav link
+  const links = [...document.querySelectorAll('.links a')];
+  const so = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.hash === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('section[id]').forEach((s) => so.observe(s));
 
-    themeBtn.addEventListener("click", () => {
-      applyTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light");
-    });
-    fsSelect.addEventListener("change", () => applyFontScale(parseFloat(fsSelect.value)));
-  })();
-
-  // FAQ accordion
-  document.querySelectorAll(".faq-item").forEach((item) => {
-    item.querySelector(".faq-q").addEventListener("click", () => {
-      item.classList.toggle("open");
-    });
+  // work filters
+  document.getElementById('filters').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    document.querySelectorAll('#filters button').forEach((x) => x.classList.toggle('on', x === b));
+    document.querySelectorAll('#workGrid .wc').forEach((c) => c.classList.toggle('hide', b.dataset.f !== 'all' && !c.dataset.c.split(' ').includes(b.dataset.f)));
   });
 
-  // scroll-in reveal animation
-  (function(){
-    const targets = document.querySelectorAll(".reveal");
-    if (!("IntersectionObserver" in window)) {
-      targets.forEach((el) => el.classList.add("in-view"));
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in-view");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15, rootMargin: "0px 0px -80px 0px" });
-    targets.forEach((el) => observer.observe(el));
-  })();
+  // copy buttons
+  document.querySelectorAll('[data-copy]').forEach((b) => b.onclick = () => navigator.clipboard?.writeText(b.dataset.copy).then(() => { b.textContent = 'คัดลอกแล้ว ✓'; setTimeout(() => b.textContent = 'คัดลอก', 1500); }).catch(() => {}));
 
-  // testimonials carousel
-  (function(){
-    const slides = Array.from(document.querySelectorAll('.testi-slide'));
-    const dotsWrap = document.getElementById('testiDots');
-    if (!slides.length || !dotsWrap) return;
-
-    slides.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.type = 'button';
-      dot.className = 'testi-dot' + (i === 0 ? ' active' : '');
-      dot.setAttribute('aria-label', `รีวิวที่ ${i + 1}`);
-      dot.addEventListener('click', () => show(i));
-      dotsWrap.appendChild(dot);
-    });
-    const dots = Array.from(dotsWrap.children);
-
-    let current = 0;
-    function show(i){
-      slides[current].classList.remove('active');
-      dots[current].classList.remove('active');
-      current = i;
-      slides[current].classList.add('active');
-      dots[current].classList.add('active');
-    }
-    if (slides.length > 1){
-      setInterval(() => show((current + 1) % slides.length), 6000);
-    }
-  })();
-
-  const certData = [
-    { src: "certificates/example-1.svg", caption: "ตัวอย่าง — วางไฟล์จริงไว้ในโฟลเดอร์ certificates/" },
-    { src: "certificates/example-2.svg", caption: "ตัวอย่าง — High Vocational Certificate" },
-    { src: "certificates/example-3.svg", caption: "ตัวอย่าง — Training / Workshop" },
-  ];
-
-  const certTrack = document.getElementById("certTrack");
-
-  function makeCard(item){
-    const card = document.createElement("div");
-    card.className = "cert-card";
-    const img = document.createElement("img");
-    img.src = item.src;
-    img.alt = item.caption;
-    img.loading = "lazy";
-    const cap = document.createElement("div");
-    cap.className = "cert-cap";
-    cap.textContent = item.caption;
-    card.appendChild(img);
-    card.appendChild(cap);
-    return card;
-  }
-
-  function renderCerts(){
-    certTrack.innerHTML = "";
-    for (let copy = 0; copy < 2; copy++){
-      certData.forEach(item => certTrack.appendChild(makeCard(item)));
-    }
-  }
-  renderCerts();
-
-  document.getElementById("certUpload").addEventListener("change", (e) => {
-    const files = Array.from(e.target.files || []);
-    files.forEach(file => {
-      const url = URL.createObjectURL(file);
-      certData.push({ src: url, caption: file.name });
-    });
-    renderCerts();
-    e.target.value = "";
+  // presentation mode: full-screen sections, ← → / PageUp PageDown / Space to step
+  const slides = [document.getElementById('top'), ...document.querySelectorAll('section[id]')];
+  let cur = 0;
+  const go = (i) => { cur = Math.max(0, Math.min(slides.length - 1, i)); slides[cur].scrollIntoView({ behavior: 'smooth' }); document.getElementById('pPos').textContent = `${cur + 1} / ${slides.length}`; };
+  const present = (on) => {
+    document.body.classList.toggle('present', on);
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
+    if (on) { root.requestFullscreen?.().catch(() => {}); go(slides.findIndex((s) => s.getBoundingClientRect().bottom > 80)); }
+    else if (document.fullscreenElement) document.exitFullscreen();
+  };
+  document.getElementById('presentBtn').onclick = () => present(!document.body.classList.contains('present'));
+  document.getElementById('pExit').onclick = () => present(false);
+  document.getElementById('pPrev').onclick = () => go(cur - 1);
+  document.getElementById('pNext').onclick = () => go(cur + 1);
+  addEventListener('keydown', (e) => {
+    if (!document.body.classList.contains('present')) return;
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(cur + 1); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
+    else if (e.key === 'Escape') present(false);
   });
-
-  // contact form
-  (function(){
-    const form = document.getElementById('contactForm');
-    const statusEl = document.getElementById('cf-status');
-    const submitBtn = document.getElementById('cf-submit');
-    if (!form) return;
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const name = form.name.value.trim();
-      const email = form.email.value.trim();
-      const type = form.project_type.value;
-      const subject = form.subject.value.trim();
-      const message = form.message.value.trim();
-
-      const body = encodeURIComponent(
-        `ชื่อ: ${name}\nอีเมล: ${email}\nประเภทงาน: ${type}\n\n${message}`
-      );
-      const mailSubject = encodeURIComponent(subject || `ติดต่องานจากเว็บพอร์ตโฟลิโอ — ${name}`);
-
-      submitBtn.disabled = true;
-      statusEl.textContent = 'กำลังเปิดโปรแกรมอีเมล...';
-      statusEl.className = 'form-status';
-
-      window.location.href = `mailto:sumetphuphakdee@gmail.com?subject=${mailSubject}&body=${body}`;
-
-      statusEl.textContent = 'เปิดโปรแกรมอีเมลแล้ว — กด "ส่ง" ในโปรแกรมอีเมลของคุณเพื่อยืนยัน';
-      statusEl.className = 'form-status ok';
-      submitBtn.disabled = false;
-    });
-  })();
 </script>
 </body>
 </html>
