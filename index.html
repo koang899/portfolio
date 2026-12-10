@@ -197,7 +197,8 @@
   @media(max-width:860px){.two{grid-template-columns:1fr}}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
   .panel h3{font-size:15px;font-family:var(--body);font-weight:700;margin-bottom:12px}
-  .edu{padding:14px 0;border-top:1px solid var(--line)} .edu:first-of-type{border-top:0;padding-top:0}
+  .edu{padding:14px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:16px}
+  .elogo{flex:none;width:52px;height:52px;object-fit:contain;border-radius:12px;background:#fff;padding:4px;display:grid;place-items:center;font-size:12px;font-weight:700;color:#0B2A66;border:1px solid var(--line)} .edu:first-of-type{border-top:0;padding-top:0}
   .edu b{display:block;font-size:14.5px}
   .edu span{color:var(--ink-2);font-size:13px}
   .edu .gpa{font-family:var(--mono);color:var(--accent-2);font-size:12px}
@@ -603,9 +604,9 @@
     <div class="two">
       <div class="panel">
         <h3>การศึกษา</h3>
-        <div class="edu"><b>ปริญญาตรี วิศวกรรมคอมพิวเตอร์</b><span>มหาวิทยาลัยราชภัฏมหาสารคาม</span> · <span class="gpa">GPA 3.37</span></div>
-        <div class="edu"><b>ปวส. เทคโนโลยีคอมพิวเตอร์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.62</span></div>
-        <div class="edu"><b>ปวช. อิเล็กทรอนิกส์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.31</span></div>
+        <div class="edu"><img class="elogo" src="assets/edu-rmu.png" alt="ตรามหาวิทยาลัยราชภัฏมหาสารคาม"><div><b>ปริญญาตรี วิศวกรรมคอมพิวเตอร์</b><span>มหาวิทยาลัยราชภัฏมหาสารคาม</span> · <span class="gpa">GPA 3.37</span></div></div>
+        <div class="edu"><img class="elogo" src="assets/edu-ktc.png" alt="ตราวิทยาลัยเทคนิคกาฬสินธุ์" onerror="this.outerHTML='&lt;span class=&quot;elogo mono&quot;&gt;KTC&lt;/span&gt;'"><div><b>ปวส. เทคโนโลยีคอมพิวเตอร์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.62</span></div></div>
+        <div class="edu"><img class="elogo" src="assets/edu-ktc.png" alt="ตราวิทยาลัยเทคนิคกาฬสินธุ์" onerror="this.outerHTML='&lt;span class=&quot;elogo mono&quot;&gt;KTC&lt;/span&gt;'"><div><b>ปวช. อิเล็กทรอนิกส์</b><span>วิทยาลัยเทคนิคกาฬสินธุ์</span> · <span class="gpa">GPA 3.31</span></div></div>
       </div>
       <div class="panel">
         <h3>ความพร้อมในการทำงาน</h3>
