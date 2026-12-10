@@ -177,6 +177,9 @@
   .xp{display:grid;grid-template-columns:170px 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px}
   @media(max-width:720px){.xp{grid-template-columns:1fr;gap:6px}}
   .xp .when{font-family:var(--mono);font-size:12.5px;color:var(--accent-2);font-weight:600}
+  .colo{width:150px;height:60px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;padding:8px 14px;margin-bottom:14px}
+  .colo.dark{background:#0B1220}
+  .colo img{max-width:100%;max-height:100%;object-fit:contain}
   .xp .when small{display:block;color:var(--ink-3);font-weight:400;margin-top:2px}
   .xp h3{font-size:18px;font-weight:700}
   .xp .co{color:var(--ink-2);font-size:14px;margin:2px 0 14px}
@@ -540,7 +543,7 @@
     </div>
     <div class="tl">
       <div class="xp">
-        <div class="when">2023 — ปัจจุบัน<small>Prachinburi</small></div>
+        <div class="when"><div class="colo dark"><img src="assets/co-starteam.png" alt="STARTEAM Global" style="transform:scale(1.35)"></div>2023 — ปัจจุบัน<small>Prachinburi</small></div>
         <div>
           <h3>IT Engineer</h3>
           <div class="co">STARTEAM Global (Thailand) Co., Ltd.</div>
@@ -555,7 +558,7 @@
         </div>
       </div>
       <div class="xp">
-        <div class="when">2020 — 2023<small>Prachinburi</small></div>
+        <div class="when"><div class="colo"><img src="assets/co-canon.png" alt="Canon"></div>2020 — 2023<small>Prachinburi</small></div>
         <div>
           <h3>Programmer (Infrastructure)</h3>
           <div class="co">Canon Prachinburi (Thailand) Ltd.</div>
@@ -568,7 +571,7 @@
         </div>
       </div>
       <div class="xp">
-        <div class="when">2019<small>Internship</small></div>
+        <div class="when"><div class="colo"><img src="assets/co-absolute.png" alt="Absolute Communications" style="transform:scale(1.6)"></div>2019<small>Internship</small></div>
         <div>
           <h3>Technical Support (Intern – Vendor)</h3>
           <div class="co">Absolute Communication Systems</div>
